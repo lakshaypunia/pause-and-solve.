@@ -1,0 +1,15 @@
+# render outputs inside the generator folders (finished videos are copied to /videos)
+generators/**/out*/
+generators/**/*.wav
+generators/**/*.v.mp4
+generators/tetris/jelly
+generators/tetris/out.bin
+generators/tetris/in.txt
+generators/tetris/events.txt
+__pycache__/
+*.pyc
+*.png
+!docs/img/*.png
+.env
+*.env
+secrets*

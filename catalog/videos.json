@@ -1,0 +1,2516 @@
+[
+ {
+  "id": "puzzle-1-bird",
+  "n": 1,
+  "name": "Puzzle 1 - bird",
+  "series": "Never moves",
+  "format": "never-moves",
+  "generator": "gen/render.py (cfg/)",
+  "file": "videos/puzzle-1-bird.mp4",
+  "youtube": {
+   "title": "One bird in this sketch NEVER moves 🐦 Can you find it? #shorts",
+   "description": "Every bird is flapping… except one. Spot the one that never moves and comment its cell 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #findit #puzzle #eyetest #brainteaser",
+   "tags": [
+    "find the odd one",
+    "spot it",
+    "eye test",
+    "puzzle",
+    "brain teaser",
+    "visual puzzle",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the cell 👇 I'll pin the first correct answer 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Every bird is flapping… except one. Spot the one that never moves and comment its cell 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #findit #puzzle #eyetest #brainteaser"
+  },
+  "answer": "E10",
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-2-fish",
+  "n": 2,
+  "name": "Puzzle 2 - fish",
+  "series": "Never moves",
+  "format": "never-moves",
+  "generator": "gen/render.py (cfg/)",
+  "file": "videos/puzzle-2-fish.mp4",
+  "youtube": {
+   "title": "One fish NEVER swims 🐟 Can you find it? #shorts",
+   "description": "All the fish are swimming… except one. Find it and comment the cell 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #findit #puzzle #eyetest #brainteaser",
+   "tags": [
+    "find the odd one",
+    "spot it",
+    "eye test",
+    "puzzle",
+    "brain teaser",
+    "visual puzzle",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the cell 👇 I'll pin the first correct answer 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "All the fish are swimming… except one. Find it and comment the cell 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #findit #puzzle #eyetest #brainteaser"
+  },
+  "answer": "J11",
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-3-butterfly",
+  "n": 3,
+  "name": "Puzzle 3 - butterfly",
+  "series": "Never moves",
+  "format": "never-moves",
+  "generator": "gen/render.py (cfg/)",
+  "file": "videos/puzzle-3-butterfly.mp4",
+  "youtube": {
+   "title": "One butterfly NEVER flies 🦋 Can you spot it? #shorts",
+   "description": "Every butterfly is flapping… except one. Find it and comment the cell 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #findit #puzzle #eyetest #brainteaser",
+   "tags": [
+    "find the odd one",
+    "spot it",
+    "eye test",
+    "puzzle",
+    "brain teaser",
+    "visual puzzle",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the cell 👇 I'll pin the first correct answer 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Every butterfly is flapping… except one. Find it and comment the cell 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #findit #puzzle #eyetest #brainteaser"
+  },
+  "answer": "C8",
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-4-bee",
+  "n": 4,
+  "name": "Puzzle 4 - bee",
+  "series": "Never moves",
+  "format": "never-moves",
+  "generator": "gen/render.py (cfg/)",
+  "file": "videos/puzzle-4-bee.mp4",
+  "youtube": {
+   "title": "One bee NEVER buzzes 🐝 Can you spot it? #shorts",
+   "description": "All the bees are buzzing… except one. Find it and comment the cell 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #findit #puzzle #eyetest #brainteaser",
+   "tags": [
+    "find the odd one",
+    "spot it",
+    "eye test",
+    "puzzle",
+    "brain teaser",
+    "visual puzzle",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the cell 👇 I'll pin the first correct answer 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "All the bees are buzzing… except one. Find it and comment the cell 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #findit #puzzle #eyetest #brainteaser"
+  },
+  "answer": "H10",
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-5-ladybug",
+  "n": 5,
+  "name": "Puzzle 5 - ladybug",
+  "series": "Never moves",
+  "format": "never-moves",
+  "generator": "gen/render.py (cfg/)",
+  "file": "videos/puzzle-5-ladybug.mp4",
+  "youtube": {
+   "title": "One ladybug NEVER moves 🐞 Only sharp eyes find it #shorts",
+   "description": "Every ladybug is crawling… except one. Find it and comment the cell 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #findit #puzzle #eyetest #brainteaser",
+   "tags": [
+    "find the odd one",
+    "spot it",
+    "eye test",
+    "puzzle",
+    "brain teaser",
+    "visual puzzle",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the cell 👇 I'll pin the first correct answer 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Every ladybug is crawling… except one. Find it and comment the cell 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #findit #puzzle #eyetest #brainteaser"
+  },
+  "answer": "B8",
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-6-tangled-lines",
+  "n": 6,
+  "name": "Puzzle 6 - tangled lines",
+  "series": "Eye test",
+  "format": "eye-test",
+  "generator": "p2/p_tangle.py",
+  "file": "videos/puzzle-6-tangled-lines.mp4",
+  "youtube": {
+   "title": "Which line leads to the GIFT? 🎁 Only 3% get this right #shorts",
+   "description": "Follow the tangled lines with your eyes only. Is it A, B, C or D? Comment your answer 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #puzzle #eyetest #brainteaser #iqtest",
+   "tags": [
+    "eye test",
+    "puzzle",
+    "brain teaser",
+    "visual puzzle",
+    "can you find it",
+    "pause and solve"
+   ],
+   "pinned_comment": "A, B, C or D? Comment your answer 👇 I'll pin the first correct one 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Follow the tangled lines with your eyes only. Is it A, B, C or D? Comment your answer 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #puzzle #eyetest #brainteaser #iqtest"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-7-cup-shuffle",
+  "n": 7,
+  "name": "Puzzle 7 - cup shuffle",
+  "series": "Eye test",
+  "format": "eye-test",
+  "generator": "p2/p_cups.py",
+  "file": "videos/puzzle-7-cup-shuffle.mp4",
+  "youtube": {
+   "title": "Keep your eye on the ball 👀 Where is it? #shorts",
+   "description": "Watch the cups shuffle and track the ball. Cup 1, 2 or 3? It's harder than it looks 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #cupshuffle #eyetest #puzzle #challenge",
+   "tags": [
+    "eye test",
+    "cup shuffle",
+    "puzzle",
+    "brain teaser",
+    "can you find it",
+    "pause and solve"
+   ],
+   "pinned_comment": "Cup 1, 2 or 3? Comment your answer 👇",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Watch the cups shuffle and track the ball. Cup 1, 2 or 3? It's harder than it looks 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #cupshuffle #eyetest #puzzle #challenge"
+  },
+  "answer": "cup 3",
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-8-odd-emoji",
+  "n": 8,
+  "name": "Puzzle 8 - odd emoji",
+  "series": "Odd emoji",
+  "format": "odd-emoji",
+  "generator": "p2/p_emoji.py",
+  "file": "videos/puzzle-8-odd-emoji.mp4",
+  "youtube": {
+   "title": "Only 1% can find the odd emoji in 10 seconds 😳 #shorts",
+   "description": "One emoji in this grid is different. Can you find it before the timer runs out? 👀\nComment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #findtheoddoneout #emojichallenge #puzzle #brainteaser",
+   "tags": [
+    "find the odd emoji",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "eye test",
+    "brain teaser",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the cell 👇 I'll pin the first correct answer 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "One emoji in this grid is different. Can you find it before the timer runs out? 👀\nComment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #findtheoddoneout #emojichallenge #puzzle #brainteaser"
+  },
+  "answer": "G5",
+  "notes": "Best performer: ~15K views (Instagram)",
+  "status": {
+   "instagram": "posted",
+   "youtube": "unknown"
+  },
+  "known_metrics": {
+   "instagram": {
+    "views": 15000
+   }
+  }
+ },
+ {
+  "id": "puzzle-9-count-the-triangles",
+  "n": 9,
+  "name": "Puzzle 9 - count the triangles",
+  "series": "IQ / logic",
+  "format": "iq-logic",
+  "generator": "p2/p_triangles.py",
+  "file": "videos/puzzle-9-count-the-triangles.mp4",
+  "youtube": {
+   "title": "How many triangles do you see? Most people say 20 🔺 #shorts",
+   "description": "Count every triangle, including the hidden ones. Comment your number 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #iqpuzzle #triangles #brainteaser #puzzle",
+   "tags": [
+    "count the triangles",
+    "iq test",
+    "brain teaser",
+    "puzzle",
+    "iq challenge",
+    "pause and solve"
+   ],
+   "pinned_comment": "How many did you count? Comment your number 👇",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Count every triangle, including the hidden ones. Comment your number 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #iqpuzzle #triangles #brainteaser #puzzle"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-10-neon-memory-test",
+  "n": 10,
+  "name": "Puzzle 10 - neon memory test",
+  "series": "Memory",
+  "format": "memory",
+  "generator": "p2/p_memory.py",
+  "file": "videos/puzzle-10-neon-memory-test.mp4",
+  "youtube": {
+   "title": "Memory test: memorize this in 4 seconds 🧠 #shorts",
+   "description": "You get 4 seconds to memorize the grid. Then answer: A, B, C or D? Comment below 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #memorytest #brainteaser #puzzle #challenge",
+   "tags": [
+    "memory test",
+    "brain test",
+    "puzzle",
+    "brain teaser",
+    "memory challenge",
+    "pause and solve"
+   ],
+   "pinned_comment": "A, B, C or D? Comment before you replay 👇",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "You get 4 seconds to memorize the grid. Then answer: A, B, C or D? Comment below 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #memorytest #brainteaser #puzzle #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-11-crack-the-code",
+  "n": 11,
+  "name": "Puzzle 11 - crack the code",
+  "series": "IQ / logic",
+  "format": "iq-logic",
+  "generator": "p3/p_code.py",
+  "file": "videos/puzzle-11-crack-the-code.mp4",
+  "youtube": {
+   "title": "Crack the 3-digit code 🔐 Only real detectives can #shorts",
+   "description": "Use the clues to find the 3-digit code. Comment it below 👇 No peeking at the comments first 👀\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #crackthecode #logicpuzzle #brainteaser #puzzle",
+   "tags": [
+    "crack the code",
+    "logic puzzle",
+    "riddle",
+    "brain teaser",
+    "puzzle",
+    "detective puzzle",
+    "pause and solve"
+   ],
+   "pinned_comment": "What's the code? Comment it 👇 I'll pin the first correct one 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Use the clues to find the 3-digit code. Comment it below 👇 No peeking at the comments first 👀\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #crackthecode #logicpuzzle #brainteaser #puzzle"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-12-which-glass-fills-first",
+  "n": 12,
+  "name": "Puzzle 12 - which glass fills first",
+  "series": "IQ / logic",
+  "format": "iq-logic",
+  "generator": "p3/p_glass.py (+ glass_sim.py)",
+  "file": "videos/puzzle-12-which-glass-fills-first.mp4",
+  "youtube": {
+   "title": "Which glass fills FIRST? 🥤 Most people get it wrong #shorts",
+   "description": "Follow the pipes carefully. Red valve = blocked pipe. Comment the glass number 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #whichglassfillsfirst #logicpuzzle #puzzle #brainteaser",
+   "tags": [
+    "which glass fills first",
+    "logic puzzle",
+    "brain teaser",
+    "puzzle",
+    "iq test",
+    "pause and solve"
+   ],
+   "pinned_comment": "Which glass fills first? Comment the number 👇",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Follow the pipes carefully. Red valve = blocked pipe. Comment the glass number 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #whichglassfillsfirst #logicpuzzle #puzzle #brainteaser"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-13-iq-matrix",
+  "n": 13,
+  "name": "Puzzle 13 - IQ matrix",
+  "series": "IQ test",
+  "format": "iq-matrix",
+  "generator": "p3/p_matrix.py (+ matrix_engine.py)",
+  "file": "videos/puzzle-13-iq-matrix.mp4",
+  "youtube": {
+   "title": "IQ Test No. 13: Which tile completes it? Only 2% solve it 🧠 #shorts",
+   "description": "Find the pattern and pick A, B, C or D. Pause if you need more time ⏱️\nComment your answer 👇\n\nFollow for a new IQ puzzle every day 🧠\n\n#shorts #iqtest #puzzle #logicpuzzle #brainteaser",
+   "tags": [
+    "iq test",
+    "pattern puzzle",
+    "logic puzzle",
+    "brain teaser",
+    "puzzle",
+    "iq challenge",
+    "pause and solve"
+   ],
+   "pinned_comment": "A, B, C or D? Comment your answer 👇 Only 2% get it right 🧠",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Find the pattern and pick A, B, C or D. Pause if you need more time ⏱️\nComment your answer 👇\n\nFollow for a new IQ puzzle every day 🧠\n\n#pauseandsolve #iqtest #puzzle #logicpuzzle #brainteaser"
+  },
+  "answer": null,
+  "notes": "User likes IQ-matrix style",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-14-iq-rotation",
+  "n": 14,
+  "name": "Puzzle 14 - IQ rotation",
+  "series": "IQ test",
+  "format": "iq-matrix",
+  "generator": "p3/p_matrix_more.py",
+  "file": "videos/puzzle-14-iq-rotation.mp4",
+  "youtube": {
+   "title": "IQ Test No. 14: Which tile completes it? 🔄 #shorts",
+   "description": "Watch how the shapes rotate across each row, then pick A, B, C or D ⏱️\nComment your answer 👇\n\nFollow for a new IQ puzzle every day 🧠\n\n#shorts #iqtest #puzzle #logicpuzzle #brainteaser",
+   "tags": [
+    "iq test",
+    "pattern puzzle",
+    "logic puzzle",
+    "brain teaser",
+    "puzzle",
+    "iq challenge",
+    "pause and solve"
+   ],
+   "pinned_comment": "A, B, C or D? Comment your answer 👇 Only 2% get it right 🧠",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Watch how the shapes rotate across each row, then pick A, B, C or D ⏱️\nComment your answer 👇\n\nFollow for a new IQ puzzle every day 🧠\n\n#pauseandsolve #iqtest #puzzle #logicpuzzle #brainteaser"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-15-iq-overlay",
+  "n": 15,
+  "name": "Puzzle 15 - IQ overlay",
+  "series": "IQ test",
+  "format": "iq-matrix",
+  "generator": "p3/p_matrix_more.py",
+  "file": "videos/puzzle-15-iq-overlay.mp4",
+  "youtube": {
+   "title": "IQ Test No. 15: Which tile completes it? Only 2% get it 🧠 #shorts",
+   "description": "Combine the first two tiles in each row to find the third. A, B, C or D? ⏱️\nComment your answer 👇\n\nFollow for a new IQ puzzle every day 🧠\n\n#shorts #iqtest #puzzle #logicpuzzle #brainteaser",
+   "tags": [
+    "iq test",
+    "pattern puzzle",
+    "logic puzzle",
+    "brain teaser",
+    "puzzle",
+    "iq challenge",
+    "pause and solve"
+   ],
+   "pinned_comment": "A, B, C or D? Comment your answer 👇 Only 2% get it right 🧠",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Combine the first two tiles in each row to find the third. A, B, C or D? ⏱️\nComment your answer 👇\n\nFollow for a new IQ puzzle every day 🧠\n\n#pauseandsolve #iqtest #puzzle #logicpuzzle #brainteaser"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "puzzle-16-iq-add-the-dots",
+  "n": 16,
+  "name": "Puzzle 16 - IQ add the dots",
+  "series": "IQ test",
+  "format": "iq-matrix",
+  "generator": "p3/p_matrix_more.py",
+  "file": "videos/puzzle-16-iq-add-the-dots.mp4",
+  "youtube": {
+   "title": "IQ Test No. 16: Count the dots and complete the pattern 🧠 #shorts",
+   "description": "Work out how the dots add up, then pick A, B, C or D ⏱️\nComment your answer 👇\n\nFollow for a new IQ puzzle every day 🧠\n\n#shorts #iqtest #puzzle #logicpuzzle #brainteaser",
+   "tags": [
+    "iq test",
+    "pattern puzzle",
+    "logic puzzle",
+    "brain teaser",
+    "puzzle",
+    "iq challenge",
+    "pause and solve"
+   ],
+   "pinned_comment": "A, B, C or D? Comment your answer 👇 Only 2% get it right 🧠",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Work out how the dots add up, then pick A, B, C or D ⏱️\nComment your answer 👇\n\nFollow for a new IQ puzzle every day 🧠\n\n#pauseandsolve #iqtest #puzzle #logicpuzzle #brainteaser"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-1-mug-smash-v2",
+  "n": 17,
+  "name": "Pause 1 - mug smash v2",
+  "series": "Pause challenge",
+  "format": "pause-object",
+  "generator": "p3/p_pause_v2.py",
+  "file": "videos/pause-1-mug-smash-v2.mp4",
+  "youtube": {
+   "title": "Pause before the mug SMASHES! Can you hit 0 ms? ☕ #shorts",
+   "description": "The cat is pushing the mug off the table 😼 Pause the video at exactly 0 ms. Comment your best score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "The cat is pushing the mug off the table 😼 Pause the video at exactly 0 ms. Comment your best score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-2-balloon-pop",
+  "n": 18,
+  "name": "Pause 2 - balloon pop",
+  "series": "Pause challenge",
+  "format": "pause-object",
+  "generator": "p3/p_balloon.py",
+  "file": "videos/pause-2-balloon-pop.mp4",
+  "youtube": {
+   "title": "Pause the moment the balloon POPS! 🎈 Can you hit 0 ms? #shorts",
+   "description": "Watch the gauge and pause on the exact frame it pops. Comment your best score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #balloon #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "balloon pop",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Watch the gauge and pause on the exact frame it pops. Comment your best score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #balloon #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-3-perfect-pour",
+  "n": 19,
+  "name": "Pause 3 - perfect pour",
+  "series": "Pause challenge",
+  "format": "pause-object",
+  "generator": "p3/p_pour.py",
+  "file": "videos/pause-3-perfect-pour.mp4",
+  "youtube": {
+   "title": "Stop the pour at EXACTLY full! 🧃 #shorts",
+   "description": "Pause the video the moment the juice reaches the rim. Not a drop more. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #satisfying #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "satisfying",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Pause the video the moment the juice reaches the rim. Not a drop more. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #satisfying #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "hook-1-find-the-word-smart",
+  "n": 20,
+  "name": "Hook 1 - find the word SMART",
+  "series": "Word search",
+  "format": "word-search",
+  "generator": "p3/p_hook.py (+ hook_kit.py)",
+  "file": "videos/hook-1-find-the-word-smart.mp4",
+  "youtube": {
+   "title": "Find the word SMART in 10 seconds 🔎 Only 3% can #shorts",
+   "description": "SMART is hidden somewhere in this grid. Comment where the S is (like C7) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #wordsearch #findtheword #puzzle #brainteaser",
+   "tags": [
+    "word search",
+    "find the word",
+    "word puzzle",
+    "brain teaser",
+    "puzzle",
+    "pause and solve"
+   ],
+   "pinned_comment": "Where's the S? Comment the cell 👇",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "SMART is hidden somewhere in this grid. Comment where the S is (like C7) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #wordsearch #findtheword #puzzle #brainteaser"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "hook-2-fruit-math",
+  "n": 21,
+  "name": "Hook 2 - fruit math",
+  "series": "Math",
+  "format": "fruit-math",
+  "generator": "p3/p_hook_math.py",
+  "file": "videos/hook-2-fruit-math.mp4",
+  "youtube": {
+   "title": "95% get this fruit math WRONG 🍎 #shorts",
+   "description": "Solve the last line. Look closely, every fruit counts 👀 Comment just the number 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #mathpuzzle #fruitmath #iqtest #brainteaser",
+   "tags": [
+    "math puzzle",
+    "fruit math",
+    "iq test",
+    "brain teaser",
+    "puzzle",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment just the number 👇",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Solve the last line. Look closely, every fruit counts 👀 Comment just the number 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #mathpuzzle #fruitmath #iqtest #brainteaser"
+  },
+  "answer": null,
+  "notes": "User felt this one is kid-level",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "hook-3-spot-3-differences",
+  "n": 22,
+  "name": "Hook 3 - spot 3 differences",
+  "series": "Eye test",
+  "format": "spot-difference",
+  "generator": "p3/p_hook_diff.py",
+  "file": "videos/hook-3-spot-3-differences.mp4",
+  "youtube": {
+   "title": "Spot the 3 differences in 15 seconds 👀 Only 1% find all 3 #shorts",
+   "description": "How many differences did you find? Comment 1, 2 or 3 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #spotthedifference #eyetest #puzzle #emoji",
+   "tags": [
+    "spot the difference",
+    "eye test",
+    "puzzle",
+    "brain teaser",
+    "visual puzzle",
+    "pause and solve"
+   ],
+   "pinned_comment": "How many did you find? 1, 2 or 3? 👇",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "How many differences did you find? Comment 1, 2 or 3 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #spotthedifference #eyetest #puzzle #emoji"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "hook-4-who-ate-my-momos",
+  "n": 23,
+  "name": "Hook 4 - who ate my momos",
+  "series": "IQ / logic",
+  "format": "logic-chat",
+  "generator": "p3/p_hook_chat.py",
+  "file": "videos/hook-4-who-ate-my-momos.mp4",
+  "youtube": {
+   "title": "Who ate the momos? 🥟 Only ONE of them is telling the truth #shorts",
+   "description": "The hostel gang is arguing in the group chat. Only one person is telling the truth. Who ate the momos? Comment the name 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #logicpuzzle #riddle #detective #brainteaser",
+   "tags": [
+    "logic puzzle",
+    "riddle",
+    "who did it",
+    "brain teaser",
+    "detective puzzle",
+    "pause and solve"
+   ],
+   "pinned_comment": "Who ate the momos? Comment the name 👇",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "The hostel gang is arguing in the group chat. Only one person is telling the truth. Who ate the momos? Comment the name 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #logicpuzzle #riddle #detective #brainteaser"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "hook-5-move-one-matchstick",
+  "n": 24,
+  "name": "Hook 5 - move one matchstick",
+  "series": "Matchstick",
+  "format": "matchstick",
+  "generator": "p3/p_hook_match.py (+ match_solver.py)",
+  "file": "videos/hook-5-move-one-matchstick.mp4",
+  "youtube": {
+   "title": "Move ONE matchstick to fix 8+5=2 🔥 Only 2% can #shorts",
+   "description": "8+5=2 is wrong. Move just ONE matchstick to make it true 🔥 You have 15 seconds before the match burns out ⏱️\nComment the new equation 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #matchstickpuzzle #puzzle #iqtest #brainteaser",
+   "tags": [
+    "matchstick puzzle",
+    "move one matchstick",
+    "math puzzle",
+    "iq test",
+    "brain teaser",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the new equation 👇 I'll pin the first correct one 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "8+5=2 is wrong. Move just ONE matchstick to make it true 🔥 You have 15 seconds before the match burns out ⏱️\nComment the new equation 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #matchstickpuzzle #puzzle #iqtest #brainteaser"
+  },
+  "answer": "8-6=2",
+  "notes": "Unique solution (verified by match_solver)",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "hook-6-find-the-word-genius",
+  "n": 25,
+  "name": "Hook 6 - find the word GENIUS",
+  "series": "Word search",
+  "format": "word-search",
+  "generator": "p3/p_hook_genius.py",
+  "file": "videos/hook-6-find-the-word-genius.mp4",
+  "youtube": {
+   "title": "Find the word GENIUS 🔎 If you find it, you are one #shorts",
+   "description": "GENIUS is hidden somewhere in this grid. Comment where the G is (like C7) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #wordsearch #genius #puzzle #brainteaser",
+   "tags": [
+    "word search",
+    "find the word",
+    "word puzzle",
+    "brain teaser",
+    "puzzle",
+    "pause and solve"
+   ],
+   "pinned_comment": "Where's the G? Comment the cell 👇",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "GENIUS is hidden somewhere in this grid. Comment where the G is (like C7) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #wordsearch #genius #puzzle #brainteaser"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "hook-7-matchstick-5-3-7",
+  "n": 26,
+  "name": "Hook 7 - matchstick 5+3=7",
+  "series": "Matchstick",
+  "format": "matchstick",
+  "generator": "p3/p_hook_match2.py (+ match_solver.py)",
+  "file": "videos/hook-7-matchstick-5-3-7.mp4",
+  "youtube": {
+   "title": "Engineers only: move ONE matchstick to fix 5+3=7 🔥 #shorts",
+   "description": "5+3=7 is wrong. Move just ONE matchstick to make it true 🔥 Engineers say it's easy… prove it in 15 seconds ⏱️\nComment the new equation 👇\n\nTag an engineer friend who'd fail this 😏\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #matchstickpuzzle #engineering #puzzle #brainteaser",
+   "tags": [
+    "matchstick puzzle",
+    "move one matchstick",
+    "engineering",
+    "math puzzle",
+    "iq test",
+    "brain teaser",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the new equation 👇 I'll pin the first correct one 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "5+3=7 is wrong. Move just ONE matchstick to make it true 🔥 Engineers say it's easy… prove it in 15 seconds ⏱️\nComment the new equation 👇\n\nTag an engineer friend who'd fail this 😏\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #matchstickpuzzle #engineering #puzzle #brainteaser"
+  },
+  "answer": "5+2=7",
+  "notes": "Unique solution (verified by match_solver)",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "hook-8-iq-which-shape-is-missing",
+  "n": 27,
+  "name": "Hook 8 - IQ which shape is missing",
+  "series": "IQ test",
+  "format": "iq-matrix",
+  "generator": "p3/p_hook_iq.py",
+  "file": "videos/hook-8-iq-which-shape-is-missing.mp4",
+  "youtube": {
+   "title": "IQ Test No. 2: Which shape is missing? Only 2% get it right 🧠 #shorts",
+   "description": "Find the pattern and pick the missing shape: A, B, C or D? ⏱️ You have 15 seconds.\nComment your answer 👇 No cheating by reading the comments first 👀\n\nFollow for a new IQ puzzle every day 🧠\n\n#shorts #iqtest #puzzle #brainteaser #logicpuzzle",
+   "tags": [
+    "iq test",
+    "which shape is missing",
+    "pattern puzzle",
+    "logic puzzle",
+    "brain teaser",
+    "pause and solve"
+   ],
+   "pinned_comment": "A, B, C or D? Comment your answer 👇 Only 2% get it right 🧠",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Find the pattern and pick the missing shape: A, B, C or D? ⏱️ You have 15 seconds.\nComment your answer 👇 No cheating by reading the comments first 👀\n\nFollow for a new IQ puzzle every day 🧠\n\n#pauseandsolve #iqtest #puzzle #brainteaser #logicpuzzle"
+  },
+  "answer": "C",
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "hook-9-pause-before-the-phone-cracks",
+  "n": 28,
+  "name": "Hook 9 - pause before the phone cracks",
+  "series": "Pause challenge",
+  "format": "pause-object",
+  "generator": "p3/p_pause_phone.py",
+  "file": "videos/hook-9-pause-before-the-phone-cracks.mp4",
+  "youtube": {
+   "title": "Pause before the phone CRACKS! 📱 99% can't hit 0 ms #shorts",
+   "description": "Pause the video at exactly 0 ms before the phone hits the floor. Comment your best score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #phone #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "phone",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Pause the video at exactly 0 ms before the phone hits the floor. Comment your best score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #phone #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-4-cricket-stumps-one-chance",
+  "n": 29,
+  "name": "Pause 4 - cricket stumps (one chance)",
+  "series": "Pause challenge",
+  "format": "pause-object",
+  "generator": "p3/p_cricket.py",
+  "file": "videos/pause-4-cricket-stumps-one-chance.mp4",
+  "youtube": {
+   "title": "Pause when the ball hits the stumps 🏏 ONE chance #shorts",
+   "description": "ONE chance. 0 ms or nothing. Pause the exact moment the ball hits the stumps and comment your time 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #cricket #reflextest #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cricket",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "ONE chance. 0 ms or nothing. Pause the exact moment the ball hits the stumps and comment your time 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #cricket #reflextest #challenge"
+  },
+  "answer": null,
+  "notes": "Final version (one chance)",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-5-defuse-the-bomb-one-chance",
+  "n": 30,
+  "name": "Pause 5 - defuse the bomb (one chance)",
+  "series": "Pause challenge",
+  "format": "pause-object",
+  "generator": "p3/p_bomb.py",
+  "file": "videos/pause-5-defuse-the-bomb-one-chance.mp4",
+  "youtube": {
+   "title": "Defuse the bomb: pause at EXACTLY 0.00 💣 #shorts",
+   "description": "ONE chance. The screen goes dark… Pause the timer at exactly 0.00 to defuse it. Comment your time 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #defusethebomb #reflextest #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "defuse the bomb",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "ONE chance. The screen goes dark… Pause the timer at exactly 0.00 to defuse it. Comment your time 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #defusethebomb #reflextest #challenge"
+  },
+  "answer": null,
+  "notes": "Final version (one chance)",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-6-car-crash-short",
+  "n": 31,
+  "name": "Pause 6 - car crash (short)",
+  "series": "Pause challenge",
+  "format": "pause-object",
+  "generator": "p3/p_car.py",
+  "file": "videos/pause-6-car-crash-short.mp4",
+  "youtube": {
+   "title": "Pause before the car CRASHES! 🚗 Watch out for the fake brake #shorts",
+   "description": "It creeps… then boosts. Don't fall for the fake brake 😏 Pause at 0 ms before it crashes and comment your time 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #car #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "car crash",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "It creeps… then boosts. Don't fall for the fake brake 😏 Pause at 0 ms before it crashes and comment your time 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #car #challenge"
+  },
+  "answer": null,
+  "notes": "Final version (short)",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "cat-1-milk-glass",
+  "n": 32,
+  "name": "Cat 1 - milk glass",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_cat.py milk",
+  "file": "videos/cat-1-milk-glass.mp4",
+  "youtube": {
+   "title": "Pause before the glass SHATTERS! 🥛 Can you hit 0 ms? #shorts",
+   "description": "The cat is pushing the milk off the table 😼 Pause at exactly 0 ms. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #cat #reflextest #catlovers",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "The cat is pushing the milk off the table 😼 Pause at exactly 0 ms. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #cat #reflextest #catlovers"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "cat-2-plant-pot",
+  "n": 33,
+  "name": "Cat 2 - plant pot",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_cat.py plant",
+  "file": "videos/cat-2-plant-pot.mp4",
+  "youtube": {
+   "title": "Pause before the pot BREAKS! 🪴 Can you hit 0 ms? #shorts",
+   "description": "The cat is pushing the plant off the shelf 😼 Pause at exactly 0 ms. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #cat #reflextest #catlovers",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "The cat is pushing the plant off the shelf 😼 Pause at exactly 0 ms. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #cat #reflextest #catlovers"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "cat-3-egg-hard-mode",
+  "n": 34,
+  "name": "Cat 3 - egg HARD MODE",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/p_cat_egg.py",
+  "file": "videos/cat-3-egg-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the cat drops the egg 🥚 HARD MODE #shorts",
+   "description": "Pause the video at exactly 0 ms before the egg falls 😼🥚\nIt's faster than you think. Comment your time 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "egg",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Pause the video at exactly 0 ms before the egg falls 😼🥚\nIt's faster than you think. Comment your time 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #challenge"
+  },
+  "answer": null,
+  "notes": "Top pause reel: ~2.6K views. Base template for every knock-off reel",
+  "status": {
+   "instagram": "posted",
+   "youtube": "unknown"
+  },
+  "known_metrics": {
+   "instagram": {
+    "views": 2600
+   }
+  }
+ },
+ {
+  "id": "cat-4-flower-vase",
+  "n": 35,
+  "name": "Cat 4 - flower vase",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_cat.py vase",
+  "file": "videos/cat-4-flower-vase.mp4",
+  "youtube": {
+   "title": "Pause before the vase SMASHES! 🏺 Can you hit 0 ms? #shorts",
+   "description": "The cat is pushing the vase off the table 😼 Pause at exactly 0 ms. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #cat #reflextest #catlovers",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "The cat is pushing the vase off the table 😼 Pause at exactly 0 ms. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #cat #reflextest #catlovers"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "cat-5-birthday-cake",
+  "n": 36,
+  "name": "Cat 5 - birthday cake",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_cat.py cake",
+  "file": "videos/cat-5-birthday-cake.mp4",
+  "youtube": {
+   "title": "Pause before the cake SPLATS! 🎂 Can you hit 0 ms? #shorts",
+   "description": "The cat is pushing the birthday cake off the table 😼 Pause at exactly 0 ms. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #cat #reflextest #catlovers",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "The cat is pushing the birthday cake off the table 😼 Pause at exactly 0 ms. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #cat #reflextest #catlovers"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "cat-5-birthday-cake-hard-mode",
+  "n": 37,
+  "name": "Cat 5 - birthday cake HARD MODE",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_cat.py cake (HARD)",
+  "file": "videos/cat-5-birthday-cake-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the cake SPLATS! 🎂 HARD MODE #shorts",
+   "description": "2x speed 😼🎂 Pause at exactly 0 ms before the cake hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #cat #reflextest #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "2x speed 😼🎂 Pause at exactly 0 ms before the cake hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #cat #reflextest #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "cat-6-laptop-impossible-mode",
+  "n": 38,
+  "name": "Cat 6 - laptop IMPOSSIBLE MODE",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_cat.py laptop",
+  "file": "videos/cat-6-laptop-impossible-mode.mp4",
+  "youtube": {
+   "title": "Pause before the laptop BREAKS! 💻 IMPOSSIBLE MODE #shorts",
+   "description": "3x speed 😼💻 Almost nobody hits 0 ms on this one. Can you? Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #cat #reflextest #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "3x speed 😼💻 Almost nobody hits 0 ms on this one. Can you? Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #cat #reflextest #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "odd-emoji-2-kissing-face-hard",
+  "n": 39,
+  "name": "Odd Emoji 2 - kissing face HARD",
+  "series": "Odd emoji",
+  "format": "odd-emoji",
+  "generator": "p2/p_emoji_face_hard.py",
+  "file": "videos/odd-emoji-2-kissing-face-hard.mp4",
+  "youtube": {
+   "title": "Find the odd emoji 😗 HARD MODE #shorts",
+   "description": "One emoji is different from the rest, and the tilted faces make it tricky 👀 Comment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #findtheoddoneout #emojichallenge #puzzle #brainteaser",
+   "tags": [
+    "find the odd emoji",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "eye test",
+    "brain teaser",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the cell 👇 I'll pin the first correct answer 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "One emoji is different from the rest, and the tilted faces make it tricky 👀 Comment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #findtheoddoneout #emojichallenge #puzzle #brainteaser"
+  },
+  "answer": null,
+  "notes": "~2K views: too noisy/hard vs the 15K one",
+  "status": {
+   "instagram": "posted",
+   "youtube": "unknown"
+  },
+  "known_metrics": {
+   "instagram": {
+    "views": 2000
+   }
+  }
+ },
+ {
+  "id": "odd-emoji-3-clock-hard",
+  "n": 40,
+  "name": "Odd Emoji 3 - clock HARD",
+  "series": "Odd emoji",
+  "format": "odd-emoji",
+  "generator": "p2/p_emoji_clock_hard.py",
+  "file": "videos/odd-emoji-3-clock-hard.mp4",
+  "youtube": {
+   "title": "Find the ODD clock ⏰ HARD MODE #shorts",
+   "description": "One clock shows a different time. Find it before the timer runs out and comment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #findtheoddoneout #eyetest #puzzle #brainteaser",
+   "tags": [
+    "find the odd one",
+    "odd one out",
+    "eye test",
+    "clock puzzle",
+    "brain teaser",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the cell 👇 I'll pin the first correct answer 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "One clock shows a different time. Find it before the timer runs out and comment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #findtheoddoneout #eyetest #puzzle #brainteaser"
+  },
+  "answer": null,
+  "notes": "~2K views: too small/hard vs the 15K one",
+  "status": {
+   "instagram": "posted",
+   "youtube": "unknown"
+  },
+  "known_metrics": {
+   "instagram": {
+    "views": 2000
+   }
+  }
+ },
+ {
+  "id": "odd-emoji-4-smirking-cat",
+  "n": 41,
+  "name": "Odd Emoji 4 - smirking cat",
+  "series": "Odd emoji",
+  "format": "odd-emoji",
+  "generator": "p2/p_emoji4.py",
+  "file": "videos/odd-emoji-4-smirking-cat.mp4",
+  "youtube": {
+   "title": "Only sharp eyes can find the odd cat in 10 seconds 😼 #shorts",
+   "description": "One cat in this grid is different. Can you find it before the timer runs out? 👀\nComment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #findtheoddoneout #emojichallenge #catlovers #puzzle",
+   "tags": [
+    "find the odd emoji",
+    "odd one out",
+    "emoji challenge",
+    "cat emoji",
+    "eye test",
+    "brain teaser",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the cell 👇 I'll pin the first correct answer 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "One cat in this grid is different. Can you find it before the timer runs out? 👀\nComment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #findtheoddoneout #emojichallenge #catlovers #puzzle"
+  },
+  "answer": "E7",
+  "notes": "Exact 15K format",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "slime-tetris-will-the-last-block-fit",
+  "n": 42,
+  "name": "Slime Tetris - will the last block fit",
+  "series": "Satisfying",
+  "format": "satisfying",
+  "generator": "tetris/ (plan.py, build.py, jelly.c, render.py)",
+  "file": "videos/slime-tetris-will-the-last-block-fit.mp4",
+  "youtube": {
+   "title": "Will the last block FIT? 😳 Slime Tetris #shorts",
+   "description": "Satisfying slime Tetris 🫠 Comment YES or NO before the last block lands, then watch till the end 👇\n\nFollow for daily puzzles and satisfying videos 🧠\n\n#shorts #satisfying #oddlysatisfying #tetris #slime",
+   "tags": [
+    "satisfying",
+    "oddly satisfying",
+    "tetris",
+    "slime",
+    "satisfying video",
+    "pause and solve"
+   ],
+   "pinned_comment": "Did it fit? YES or NO 👇",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Satisfying slime Tetris 🫠 Comment YES or NO before the last block lands, then watch till the end 👇\n\nFollow for daily puzzles and satisfying videos 🧠\n\n#pauseandsolve #satisfying #oddlysatisfying #tetris #slime"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "odd-emoji-5-happy-face",
+  "n": 43,
+  "name": "Odd Emoji 5 - happy face",
+  "series": "Odd emoji",
+  "format": "odd-emoji",
+  "generator": "p2/p_emoji5.py",
+  "file": "videos/odd-emoji-5-happy-face.mp4",
+  "youtube": {
+   "title": "Only 1% can find the odd emoji in 10 seconds 😳 #shorts",
+   "description": "One emoji in this grid is different. Can you find it before the timer runs out? 👀\nComment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #findtheoddoneout #emojichallenge #puzzle #brainteaser",
+   "tags": [
+    "find the odd emoji",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "eye test",
+    "brain teaser",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the cell 👇 I'll pin the first correct answer 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "One emoji in this grid is different. Can you find it before the timer runs out? 👀\nComment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #findtheoddoneout #emojichallenge #puzzle #brainteaser"
+  },
+  "answer": "D3",
+  "notes": "15K format, medium difficulty",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "odd-emoji-6-confused-face",
+  "n": 44,
+  "name": "Odd Emoji 6 - confused face",
+  "series": "Odd emoji",
+  "format": "odd-emoji",
+  "generator": "p2/p_emoji6.py",
+  "file": "videos/odd-emoji-6-confused-face.mp4",
+  "youtube": {
+   "title": "Can you find the odd emoji? 😕 Only 1% can #shorts",
+   "description": "One emoji in this grid is different. Can you find it before the timer runs out? 👀\nComment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #findtheoddoneout #emojichallenge #puzzle #brainteaser",
+   "tags": [
+    "find the odd emoji",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "eye test",
+    "brain teaser",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the cell 👇 I'll pin the first correct answer 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "One emoji in this grid is different. Can you find it before the timer runs out? 👀\nComment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #findtheoddoneout #emojichallenge #puzzle #brainteaser"
+  },
+  "answer": "F4",
+  "notes": "15K format, hard",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "odd-emoji-7-worried-face",
+  "n": 45,
+  "name": "Odd Emoji 7 - worried face",
+  "series": "Odd emoji",
+  "format": "odd-emoji",
+  "generator": "p2/p_emoji7.py",
+  "file": "videos/odd-emoji-7-worried-face.mp4",
+  "youtube": {
+   "title": "Find the odd emoji in 10 seconds 😧 #shorts",
+   "description": "One emoji in this grid is different. Can you find it before the timer runs out? 👀\nComment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #findtheoddoneout #emojichallenge #puzzle #brainteaser",
+   "tags": [
+    "find the odd emoji",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "eye test",
+    "brain teaser",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the cell 👇 I'll pin the first correct answer 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "One emoji in this grid is different. Can you find it before the timer runs out? 👀\nComment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #findtheoddoneout #emojichallenge #puzzle #brainteaser"
+  },
+  "answer": "F7",
+  "notes": "15K format, easier",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "cat-7-big-egg-hard-mode",
+  "n": 46,
+  "name": "Cat 7 - BIG egg HARD MODE",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_egg2.py big",
+  "file": "videos/cat-7-big-egg-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the egg CRACKS! 🥚 HARD MODE #shorts",
+   "description": "Pause at exactly 0 ms before the egg hits the floor 😼🥚 It's faster than you think. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "egg",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Pause at exactly 0 ms before the egg hits the floor 😼🥚 It's faster than you think. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #challenge"
+  },
+  "answer": null,
+  "notes": "Bigger egg version of Cat 3",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "cat-8-golden-egg-hard-mode",
+  "n": 47,
+  "name": "Cat 8 - GOLDEN egg HARD MODE",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_egg2.py gold",
+  "file": "videos/cat-8-golden-egg-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the GOLDEN egg cracks! 🥇🥚 #shorts",
+   "description": "Save the golden egg 😼 Pause at exactly 0 ms before it hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "golden egg",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Save the golden egg 😼 Pause at exactly 0 ms before it hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "cat-9-giant-egg-impossible-mode",
+  "n": 48,
+  "name": "Cat 9 - GIANT egg IMPOSSIBLE MODE",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_egg2.py giant",
+  "file": "videos/cat-9-giant-egg-impossible-mode.mp4",
+  "youtube": {
+   "title": "Pause before the GIANT egg cracks! 🥚 IMPOSSIBLE MODE #shorts",
+   "description": "3x speed 😼 Almost nobody hits 0 ms on this one. Can you? Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "impossible challenge",
+    "cat",
+    "egg",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "3x speed 😼 Almost nobody hits 0 ms on this one. Can you? Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "cat-10-dino-egg-hard-mode",
+  "n": 49,
+  "name": "Cat 10 - DINO egg HARD MODE",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_egg2.py dino",
+  "file": "videos/cat-10-dino-egg-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the DINO egg cracks! 🦖🥚 #shorts",
+   "description": "The cat is about to knock the dino egg off 😼 Pause at exactly 0 ms. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "dino egg",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "The cat is about to knock the dino egg off 😼 Pause at exactly 0 ms. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "cat-11-rainbow-egg-hard-mode",
+  "n": 50,
+  "name": "Cat 11 - RAINBOW egg HARD MODE",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_egg2.py rainbow",
+  "file": "videos/cat-11-rainbow-egg-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the RAINBOW egg cracks! 🌈🥚 #shorts",
+   "description": "Save the rainbow egg 😼 Pause at exactly 0 ms before it hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "rainbow egg",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Save the rainbow egg 😼 Pause at exactly 0 ms before it hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "cat-12-grey-cat-big-egg-hard-mode",
+  "n": 51,
+  "name": "Cat 12 - grey cat BIG egg HARD MODE",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_egg2.py grey",
+  "file": "videos/cat-12-grey-cat-big-egg-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the egg CRACKS! 🥚 Grey cat edition #shorts",
+   "description": "This cat is FAST 😼 Pause at exactly 0 ms before the egg hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #catlovers #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "grey cat",
+    "egg",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "This cat is FAST 😼 Pause at exactly 0 ms before the egg hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #catlovers #challenge"
+  },
+  "answer": null,
+  "notes": "Tests grey cat vs orange cat",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-7-hamster-cupcake-hard-mode",
+  "n": 52,
+  "name": "Pause 7 - hamster cupcake HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/p_critter_hamster.py (v1 stiff arm)",
+  "file": "videos/pause-7-hamster-cupcake-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the cupcake SPLATS! 🧁 HARD MODE #shorts",
+   "description": "This hamster has no chill 🐹 Pause at exactly 0 ms before the cupcake hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #hamster #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "hamster",
+    "cupcake",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "This hamster has no chill 🐹 Pause at exactly 0 ms before the cupcake hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #hamster #challenge"
+  },
+  "answer": null,
+  "notes": "Older stiff arm",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-8-puppy-watermelon-hard-mode",
+  "n": 53,
+  "name": "Pause 8 - puppy watermelon HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/p_critter_puppy.py (v1 stiff arm)",
+  "file": "videos/pause-8-puppy-watermelon-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the watermelon SMASHES! 🍉 HARD MODE #shorts",
+   "description": "Bad puppy 🐶 Pause at exactly 0 ms before the watermelon hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #puppy #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "puppy",
+    "watermelon",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Bad puppy 🐶 Pause at exactly 0 ms before the watermelon hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #puppy #challenge"
+  },
+  "answer": null,
+  "notes": "Older stiff arm",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-9-panda-boba-hard-mode",
+  "n": 54,
+  "name": "Pause 9 - panda boba HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/p_critter_panda.py (v1 stiff arm)",
+  "file": "videos/pause-9-panda-boba-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the boba SPILLS! 🧋 HARD MODE #shorts",
+   "description": "Not the boba 😭🐼 Pause at exactly 0 ms before it hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #panda #bobatea",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "panda",
+    "boba tea",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Not the boba 😭🐼 Pause at exactly 0 ms before it hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #panda #bobatea"
+  },
+  "answer": null,
+  "notes": "Older stiff arm",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-10-cat-golden-egg-hard-mode",
+  "n": 55,
+  "name": "Pause 10 - cat GOLDEN egg HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py catgold",
+  "file": "videos/pause-10-cat-golden-egg-hard-mode.mp4",
+  "youtube": {
+   "title": "Save the GOLDEN egg! 🥇 Pause at exactly 0 ms #shorts",
+   "description": "Pause at exactly 0 ms before the golden egg hits the floor 😼 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "golden egg",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Pause at exactly 0 ms before the golden egg hits the floor 😼 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #challenge"
+  },
+  "answer": null,
+  "notes": "New arm",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-11-bunny-donut-hard-mode",
+  "n": 56,
+  "name": "Pause 11 - bunny donut HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py bunny",
+  "file": "videos/pause-11-bunny-donut-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the donut DROPS! 🐰🍩 #shorts",
+   "description": "This bunny wants the donut on the floor 🐰 Pause at exactly 0 ms before it lands. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #bunny #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "bunny",
+    "donut",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "This bunny wants the donut on the floor 🐰 Pause at exactly 0 ms before it lands. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #bunny #challenge"
+  },
+  "answer": null,
+  "notes": "New arm",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-12-hamster-boba-hard-mode",
+  "n": 57,
+  "name": "Pause 12 - hamster boba HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py hamsterboba",
+  "file": "videos/pause-12-hamster-boba-hard-mode.mp4",
+  "youtube": {
+   "title": "Not the boba 😭🐹 Pause before it SPILLS! #shorts",
+   "description": "This hamster has no chill 🐹 Pause at exactly 0 ms before the boba hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #hamster #bobatea",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "hamster",
+    "boba tea",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "This hamster has no chill 🐹 Pause at exactly 0 ms before the boba hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #hamster #bobatea"
+  },
+  "answer": null,
+  "notes": "New arm",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-13-puppy-cupcake-impossible-mode",
+  "n": 58,
+  "name": "Pause 13 - puppy cupcake IMPOSSIBLE MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py puppycake",
+  "file": "videos/pause-13-puppy-cupcake-impossible-mode.mp4",
+  "youtube": {
+   "title": "Pause before the cupcake SPLATS! 🧁 IMPOSSIBLE MODE #shorts",
+   "description": "3x speed 🐶 Almost nobody hits 0 ms on this one. Can you? Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #puppy #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "impossible challenge",
+    "puppy",
+    "cupcake",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "3x speed 🐶 Almost nobody hits 0 ms on this one. Can you? Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #puppy #challenge"
+  },
+  "answer": null,
+  "notes": "New arm",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-14-panda-watermelon-hard-mode",
+  "n": 59,
+  "name": "Pause 14 - panda watermelon HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py pandamelon",
+  "file": "videos/pause-14-panda-watermelon-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the watermelon SMASHES! 🍉🐼 #shorts",
+   "description": "This panda is up to no good 🐼 Pause at exactly 0 ms before the watermelon hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #panda #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "panda",
+    "watermelon",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "This panda is up to no good 🐼 Pause at exactly 0 ms before the watermelon hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #panda #challenge"
+  },
+  "answer": null,
+  "notes": "New arm",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-15-cat-tomato-hard-mode",
+  "n": 60,
+  "name": "Pause 15 - cat tomato HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py cattomato",
+  "file": "videos/pause-15-cat-tomato-hard-mode.mp4",
+  "youtube": {
+   "title": "Save the tomato 🍅 Pause before it SPLATS! #shorts",
+   "description": "Save the tomato 🍅 Pause at exactly 0 ms before it hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #catlovers #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "tomato",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Save the tomato 🍅 Pause at exactly 0 ms before it hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #catlovers #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-16-panda-pumpkin-hard-mode",
+  "n": 61,
+  "name": "Pause 16 - panda pumpkin HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py pandapumpkin",
+  "file": "videos/pause-16-panda-pumpkin-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the pumpkin SMASHES! 🎃🐼 #shorts",
+   "description": "Can you hit 0 ms before the pumpkin hits the floor? 🎃 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #panda #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "panda",
+    "pumpkin",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Can you hit 0 ms before the pumpkin hits the floor? 🎃 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #panda #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-17-puppy-coconut-hard-mode",
+  "n": 62,
+  "name": "Pause 17 - puppy coconut HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py puppycoconut",
+  "file": "videos/pause-17-puppy-coconut-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the coconut CRACKS! 🥥🐶 #shorts",
+   "description": "Can you hit 0 ms before the coconut hits the floor? 🥥 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #puppy #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "puppy",
+    "coconut",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Can you hit 0 ms before the coconut hits the floor? 🥥 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #puppy #challenge"
+  },
+  "answer": null,
+  "notes": null,
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-18-hamster-mango-impossible-mode",
+  "n": 63,
+  "name": "Pause 18 - hamster mango IMPOSSIBLE MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py hamstermango",
+  "file": "videos/pause-18-hamster-mango-impossible-mode.mp4",
+  "youtube": {
+   "title": "Not the mango 😭🥭 IMPOSSIBLE MODE #shorts",
+   "description": "3x speed 🐹 Pause at exactly 0 ms before the mango splats. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #hamster #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "impossible challenge",
+    "hamster",
+    "mango",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "3x speed 🐹 Pause at exactly 0 ms before the mango splats. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #hamster #challenge"
+  },
+  "answer": null,
+  "notes": "Good one for an Indian audience",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-19-plush-cat-big-egg-hard-mode",
+  "n": 64,
+  "name": "Pause 19 - plush cat BIG egg HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py plushegg",
+  "file": "videos/pause-19-plush-cat-big-egg-hard-mode.mp4",
+  "youtube": {
+   "title": "This soft cat has no mercy 🧸🥚 Pause at 0 ms #shorts",
+   "description": "Pause at exactly 0 ms before the egg hits the floor 😼 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #catlovers #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "plush cat",
+    "egg",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Pause at exactly 0 ms before the egg hits the floor 😼 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #catlovers #challenge"
+  },
+  "answer": null,
+  "notes": "Plush style. Compare with Cat 3",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-20-plush-cat-tomato-hard-mode",
+  "n": 65,
+  "name": "Pause 20 - plush cat tomato HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py plushtomato",
+  "file": "videos/pause-20-plush-cat-tomato-hard-mode.mp4",
+  "youtube": {
+   "title": "Soft cat, hard mode 🧸🍅 Pause before the tomato SPLATS! #shorts",
+   "description": "Pause at exactly 0 ms before the tomato hits the floor 😼 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #catlovers #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "plush cat",
+    "tomato",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Pause at exactly 0 ms before the tomato hits the floor 😼 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #catlovers #challenge"
+  },
+  "answer": null,
+  "notes": "Plush style",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-21-plush-cat-mango-hard-mode",
+  "n": 66,
+  "name": "Pause 21 - plush cat mango HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py plushmango",
+  "file": "videos/pause-21-plush-cat-mango-hard-mode.mp4",
+  "youtube": {
+   "title": "Not the mango 😭🧸 Pause before it SPLATS! #shorts",
+   "description": "Pause at exactly 0 ms before the mango hits the floor 😼 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #catlovers #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "plush cat",
+    "mango",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Pause at exactly 0 ms before the mango hits the floor 😼 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #catlovers #challenge"
+  },
+  "answer": null,
+  "notes": "Plush style",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-22-plush-cat-egg-sky",
+  "n": 67,
+  "name": "Pause 22 - plush cat egg SKY",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py bg_sky",
+  "file": "videos/pause-22-plush-cat-egg-sky.mp4",
+  "youtube": {
+   "title": "Pause before the egg CRACKS! ☁️🥚 #shorts",
+   "description": "Pause at exactly 0 ms before the egg hits the floor 😼 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #catlovers #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "plush cat",
+    "egg",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Pause at exactly 0 ms before the egg hits the floor 😼 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #catlovers #challenge"
+  },
+  "answer": null,
+  "notes": "Sky background. Test this first",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-23-plush-cat-tomato-kitchen",
+  "n": 68,
+  "name": "Pause 23 - plush cat tomato KITCHEN",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py bg_kitchen",
+  "file": "videos/pause-23-plush-cat-tomato-kitchen.mp4",
+  "youtube": {
+   "title": "Pause before the tomato SPLATS! 🍅 Kitchen chaos #shorts",
+   "description": "Pause at exactly 0 ms before the tomato hits the floor 😼 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #catlovers #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "plush cat",
+    "tomato",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Pause at exactly 0 ms before the tomato hits the floor 😼 Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #catlovers #challenge"
+  },
+  "answer": null,
+  "notes": "Kitchen background",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-24-puppy-watermelon-garden",
+  "n": 69,
+  "name": "Pause 24 - puppy watermelon GARDEN",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py bg_garden",
+  "file": "videos/pause-24-puppy-watermelon-garden.mp4",
+  "youtube": {
+   "title": "Picnic ruined? 🍉🐶 Pause before it SMASHES! #shorts",
+   "description": "Bad puppy 🐶 Pause at exactly 0 ms before the watermelon hits the grass. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #puppy #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "puppy",
+    "watermelon",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Bad puppy 🐶 Pause at exactly 0 ms before the watermelon hits the grass. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #puppy #challenge"
+  },
+  "answer": null,
+  "notes": "Garden background",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-25-panda-boba-neon",
+  "n": 70,
+  "name": "Pause 25 - panda boba NEON",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py bg_neon",
+  "file": "videos/pause-25-panda-boba-neon.mp4",
+  "youtube": {
+   "title": "Pause before the boba SPILLS! 🧋 Neon edition #shorts",
+   "description": "Not the boba 😭🐼 Pause at exactly 0 ms before it hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #panda #bobatea",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "panda",
+    "boba tea",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Not the boba 😭🐼 Pause at exactly 0 ms before it hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #panda #bobatea"
+  },
+  "answer": null,
+  "notes": "Neon background",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-26-bunny-donut-bedroom",
+  "n": 71,
+  "name": "Pause 26 - bunny donut BEDROOM",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py bg_bedroom",
+  "file": "videos/pause-26-bunny-donut-bedroom.mp4",
+  "youtube": {
+   "title": "Pause before the donut DROPS! 🍩🐰 #shorts",
+   "description": "This bunny wants the donut on the floor 🐰 Pause at exactly 0 ms before it lands. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #bunny #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "bunny",
+    "donut",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "This bunny wants the donut on the floor 🐰 Pause at exactly 0 ms before it lands. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #bunny #challenge"
+  },
+  "answer": null,
+  "notes": "Bedroom background",
+  "status": {
+   "instagram": "unknown",
+   "youtube": "unknown"
+  },
+  "known_metrics": null
+ }
+]

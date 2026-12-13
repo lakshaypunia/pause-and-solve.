@@ -1,0 +1,395 @@
+"""Pause challenge: a cat knocks a mug off the table; pause at the moment it hits (0 ms)."""
+from psroot import ROOT
+import math
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+from common import *
+
+OUT = ROOT + "/p3/out3/Puzzle 17 - pause before the mug smashes.mp4"
+WAV = ROOT + "/p3/out3/p17.wav"
+TABLE_Y, TABLE_X1, FLOOR_Y = 860, 470, 1190
+G = 3000.0
+N_DROPS = 8
+CAT_X = 215
+MUG_W, MUG_H = 74, 84
+
+
+def fr(t):
+    return round(t * FPS) / FPS
+
+
+def plan(rng):
+    drops = []
+    t = 0.0
+    fall = math.sqrt(2 * (FLOOR_Y - TABLE_Y) / G)
+    for k in range(N_DROPS):
+        appear = t
+        wait = rng.uniform(0.12, 0.55) if k else 0.35
+        swipe = appear + 0.18 + wait
+        leave = swipe + 0.14                    # mug leaves table edge
+        vx = rng.uniform(260, 420)
+        impact = fr(leave + fall)
+        leave = impact - fall
+        swipe = leave - 0.14
+        end = impact + 0.42
+        drops.append(dict(appear=appear, swipe=swipe, leave=leave, impact=impact, end=end, vx=vx,
+                          spin=rng.uniform(-6, 6), seed=int(rng.integers(1e6)), meow=(k in (0, 3, 6))))
+        t = end
+    return drops
+
+
+# ---------------- drawing ----------------
+def rgb(c, col, a=1.0):
+    c.set_source_rgba(col[0] / 255, col[1] / 255, col[2] / 255, a)
+
+
+def ell(c, x, y, rx, ry, rot=0):
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(rx, ry); c.new_sub_path(); c.arc(0, 0, 1, 0, 2 * math.pi); c.restore()
+
+
+ORANGE = (240, 150, 70)
+ORANGE_D = (196, 104, 40)
+CREAM = (252, 236, 210)
+DARK = (40, 28, 30)
+PINK = (245, 150, 160)
+
+
+def draw_cat(c, x, y, mood, paw):
+    """x,y = bottom centre of the cat sitting on the table. paw 0..1 = swipe extension."""
+    # tail
+    c.set_line_width(20); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    rgb(c, ORANGE_D)
+    c.move_to(x - 70, y - 20); c.curve_to(x - 150, y - 30, x - 150, y - 120, x - 110, y - 150); c.stroke()
+    # body
+    ell(c, x, y - 85, 88, 92); rgb(c, ORANGE); c.fill()
+    ell(c, x + 18, y - 70, 50, 62); rgb(c, CREAM); c.fill()
+    # stripes on body
+    rgb(c, ORANGE_D); c.set_line_width(9)
+    for k, yy in enumerate((y - 140, y - 115, y - 90)):
+        c.move_to(x - 82, yy); c.curve_to(x - 70, yy + 6, x - 55, yy + 4, x - 46, yy - 4); c.stroke()
+    # back paw
+    ell(c, x - 30, y - 6, 34, 16); rgb(c, ORANGE); c.fill()
+    # front paws / swipe arm
+    if paw > 0:
+        ax0, ay0 = x + 40, y - 70
+        ax1 = ax0 + 40 + 150 * paw
+        ay1 = y - 40 - 10 * paw
+        c.set_line_width(34); rgb(c, ORANGE)
+        c.move_to(ax0, ay0); c.line_to(ax1, ay1); c.stroke()
+        ell(c, ax1 + 6, ay1, 24, 19); rgb(c, CREAM); c.fill()
+    else:
+        ell(c, x + 50, y - 10, 26, 16); rgb(c, CREAM); c.fill()
+    ell(c, x + 4, y - 10, 26, 16); rgb(c, CREAM); c.fill()
+    # head
+    hx, hy = x + 10, y - 200
+    for s in (-1, 1):
+        c.move_to(hx + s * 30, hy - 50); c.line_to(hx + s * 66, hy - 108); c.line_to(hx + s * 78, hy - 30); c.close_path()
+        rgb(c, ORANGE); c.fill()
+        c.move_to(hx + s * 42, hy - 52); c.line_to(hx + s * 64, hy - 90); c.line_to(hx + s * 70, hy - 44); c.close_path()
+        rgb(c, PINK); c.fill()
+    ell(c, hx, hy, 86, 72); rgb(c, ORANGE); c.fill()
+    rgb(c, ORANGE_D); c.set_line_width(8)
+    for dx in (-18, 0, 18):
+        c.move_to(hx + dx, hy - 70); c.line_to(hx + dx * 0.8, hy - 46); c.stroke()
+    ell(c, hx + 8, hy + 26, 46, 30); rgb(c, CREAM); c.fill()
+    # eyes
+    ex = (hx - 28, hy - 4), (hx + 40, hy - 4)
+    if mood == "happy":
+        rgb(c, DARK); c.set_line_width(7)
+        for (px, py) in ex:
+            c.move_to(px - 14, py + 6); c.line_to(px, py - 8); c.line_to(px + 14, py + 6); c.stroke()
+    else:
+        look = 7 if mood == "watch" else 3
+        for (px, py) in ex:
+            ell(c, px, py, 15, 19); rgb(c, DARK); c.fill()
+            ell(c, px + look - 4, py - 7 + (6 if mood == "watch" else 0), 5, 5); rgb(c, (255, 255, 255)); c.fill()
+    # nose + mouth
+    c.move_to(hx + 6, hy + 14); c.line_to(hx + 18, hy + 14); c.line_to(hx + 12, hy + 22); c.close_path()
+    rgb(c, PINK); c.fill()
+    rgb(c, DARK); c.set_line_width(4)
+    if mood == "happy":
+        c.move_to(hx - 6, hy + 30); c.curve_to(hx + 4, hy + 44, hx + 20, hy + 44, hx + 30, hy + 30); c.stroke()
+    else:
+        c.move_to(hx + 12, hy + 22); c.curve_to(hx + 8, hy + 32, hx, hy + 32, hx - 4, hy + 28); c.stroke()
+        c.move_to(hx + 12, hy + 22); c.curve_to(hx + 16, hy + 32, hx + 24, hy + 32, hx + 28, hy + 28); c.stroke()
+    # whiskers
+    c.set_line_width(2.5); rgb(c, (255, 240, 220), 0.8)
+    for s, bx in ((-1, hx - 30), (1, hx + 52)):
+        for dy in (-6, 6):
+            c.move_to(bx, hy + 24); c.line_to(bx + s * 46, hy + 20 + dy * 2); c.stroke()
+
+
+def draw_mug(c, x, y, rot, alpha=1.0, sc=1.0):
+    """x,y = bottom centre of mug."""
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(sc, sc)
+    w, h = MUG_W, MUG_H
+    # handle
+    c.set_line_width(13); rgb(c, (240, 236, 228), alpha)
+    c.new_sub_path(); c.arc(w / 2 + 2, -h * 0.55, 20, -1.3, 1.3); c.stroke()
+    # body
+    c.rectangle(-w / 2, -h, w, h)
+    g = cairo.LinearGradient(-w / 2, 0, w / 2, 0)
+    g.add_color_stop_rgba(0, 0.82, 0.80, 0.77, alpha)
+    g.add_color_stop_rgba(0.35, 1, 0.99, 0.97, alpha)
+    g.add_color_stop_rgba(1, 0.78, 0.75, 0.72, alpha)
+    c.set_source(g); c.fill()
+    c.rectangle(-w / 2, -h * 0.62, w, 16); rgb(c, (220, 60, 60), alpha); c.fill()
+    ell(c, 0, -h, w / 2, 9); rgb(c, (110, 64, 36), alpha); c.fill()
+    c.restore()
+
+
+def draw_room(rng):
+    s, c = surf()
+    bg = cairo.LinearGradient(0, 0, 0, H)
+    bg.add_color_stop_rgb(0, 0.09, 0.08, 0.13)
+    bg.add_color_stop_rgb(0.6, 0.12, 0.10, 0.15)
+    bg.add_color_stop_rgb(1, 0.06, 0.05, 0.08)
+    c.rectangle(0, 0, W, H); c.set_source(bg); c.fill()
+    # window with moon
+    c.rectangle(650, 440, 300, 330); rgb(c, (30, 40, 70)); c.fill()
+    c.new_sub_path(); c.arc(860, 520, 34, 0, 2 * math.pi); rgb(c, (250, 240, 200)); c.fill()
+    c.set_line_width(10); rgb(c, (60, 48, 50))
+    c.rectangle(650, 440, 300, 330); c.stroke()
+    c.move_to(800, 440); c.line_to(800, 770); c.move_to(650, 605); c.line_to(950, 605); c.stroke()
+    for _ in range(14):
+        c.new_sub_path(); c.arc(rng.uniform(660, 940), rng.uniform(450, 760), rng.uniform(1, 2.4), 0, 2 * math.pi)
+        rgb(c, (255, 255, 255), 0.7); c.fill()
+    # floor
+    c.rectangle(0, FLOOR_Y, W, H - FLOOR_Y)
+    fg = cairo.LinearGradient(0, FLOOR_Y, 0, H)
+    fg.add_color_stop_rgb(0, 0.27, 0.18, 0.13)
+    fg.add_color_stop_rgb(1, 0.12, 0.08, 0.06)
+    c.set_source(fg); c.fill()
+    c.set_line_width(3); rgb(c, (0, 0, 0), 0.35)
+    for k in range(-8, 9):
+        c.move_to(W / 2 + k * 40, FLOOR_Y); c.line_to(W / 2 + k * 230, H); c.stroke()
+    for yy in (FLOOR_Y + 60, FLOOR_Y + 150, FLOOR_Y + 280, FLOOR_Y + 470):
+        c.move_to(0, yy); c.line_to(W, yy); c.stroke()
+    c.set_line_width(6); rgb(c, (0, 0, 0), 0.5)
+    c.move_to(0, FLOOR_Y); c.line_to(W, FLOOR_Y); c.stroke()
+    # lamp glow
+    rg = cairo.RadialGradient(330, 700, 20, 330, 700, 620)
+    rg.add_color_stop_rgba(0, 1.0, 0.78, 0.45, 0.30)
+    rg.add_color_stop_rgba(1, 1.0, 0.70, 0.40, 0.0)
+    c.rectangle(0, 0, W, H); c.set_source(rg); c.fill()
+    # table
+    ell(c, 230, FLOOR_Y + 6, 260, 20); rgb(c, (0, 0, 0), 0.45); c.fill()
+    rgb(c, (122, 78, 48)); c.rectangle(-10, TABLE_Y, TABLE_X1 + 10, 34); c.fill()
+    rgb(c, (150, 98, 60)); c.rectangle(-10, TABLE_Y, TABLE_X1 + 10, 10); c.fill()
+    rgb(c, (100, 62, 38))
+    c.rectangle(TABLE_X1 - 60, TABLE_Y + 34, 30, FLOOR_Y - TABLE_Y - 34); c.fill()
+    c.rectangle(40, TABLE_Y + 34, 30, FLOOR_Y - TABLE_Y - 34); c.fill()
+    return s2pil(s)
+
+
+def status(ms):
+    a = abs(ms)
+    if a < 1:
+        return "PERFECT!", (80, 240, 140)
+    if a <= 50:
+        return "SO CLOSE!", (140, 240, 110)
+    if a <= 200:
+        return ("EARLY" if ms < 0 else "LATE"), (255, 205, 70)
+    if a <= 450:
+        return ("EARLY" if ms < 0 else "LATE"), (255, 150, 60)
+    return ("TOO EARLY" if ms < 0 else "TOO LATE"), (250, 80, 80)
+
+
+def meter_layer(k, ms):
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    x0, y0, x1, y1 = 110, 1330, 970, 1540
+    d.rounded_rectangle((x0, y0, x1, y1), 30, fill=(18, 16, 22, 225), outline=(90, 86, 100, 255), width=3)
+    d.text((x0 + 40, y0 + 40), f"DROP {k + 1}/{N_DROPS}", font=font("poppins_b", 30), fill=(170, 168, 180), anchor="lm")
+    txt, col = status(ms)
+    d.text((x0 + 40, y0 + 92), txt, font=font("poppins_b", 52), fill=col, anchor="lm")
+    sign = "+" if ms > 0.5 else ("-" if ms < -0.5 else "")
+    d.text((x1 - 40, y0 + 92), f"{sign}{int(round(abs(ms)))} ms", font=font("poppins_b", 52), fill=col, anchor="rm")
+    bx0, bx1, by = x0 + 40, x1 - 40, y0 + 150
+    n = bx1 - bx0
+    for i in range(int(n)):
+        u = abs(i / n * 2 - 1)
+        if u < 0.5:
+            cc = (int(80 + 350 * u), 230, int(120 - 200 * u))
+        else:
+            cc = (250, int(230 - 300 * (u - 0.5)), 60)
+        d.line((bx0 + i, by - 7, bx0 + i, by + 7), fill=tuple(max(0, min(255, v)) for v in cc))
+    cx = (bx0 + bx1) / 2
+    d.line((cx, by - 16, cx, by + 16), fill=(80, 240, 140), width=4)
+    v = max(-700, min(700, ms))
+    nx = cx + v / 700 * n / 2
+    d.rounded_rectangle((nx - 6, by - 24, nx + 6, by + 24), 5, fill=(255, 255, 255), outline=(30, 30, 30), width=2)
+    d.text((bx0, by + 38), "-700ms", font=font("poppins_m", 24), fill=(130, 128, 140), anchor="lm")
+    d.text((cx, by + 38), "0 ms", font=font("poppins_b", 26), fill=(80, 240, 140), anchor="mm")
+    d.text((bx1, by + 38), "+700ms", font=font("poppins_m", 24), fill=(130, 128, 140), anchor="rm")
+    return lay
+
+
+def main():
+    import os
+    os.makedirs(ROOT + "/p3/out3", exist_ok=True)
+    rng = np.random.default_rng(1717)
+    drops = plan(rng)
+    TOTAL = drops[-1]["end"]
+    room = draw_room(rng).convert("RGBA")
+    d = ImageDraw.Draw(room)
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).text((W / 2 + 4, 254), "Pause before the mug SMASHES!", font=font("poppins_b", 58), fill=(0, 0, 0, 200), anchor="mm")
+    room.alpha_composite(sh.filter(ImageFilter.GaussianBlur(4)))
+    d.text((W / 2, 250), "Pause before the mug SMASHES!", font=font("poppins_b", 58), fill=(255, 255, 255), anchor="mm")
+    d.text((W / 2, 330), "Can you stop at exactly 0 ms?", font=font("poppins_b", 44), fill=(255, 205, 70), anchor="mm")
+    d.text((W / 2, 1590), "0 ms challenge  ·  comment your best score", font=font("poppins_m", 32), fill=(150, 146, 160), anchor="mm")
+
+    # shards per drop
+    shards = []
+    for dr in drops:
+        r = np.random.default_rng(dr["seed"])
+        lst = []
+        for i in range(14):
+            ang = r.uniform(math.pi * 1.05, math.pi * 1.95)
+            sp = r.uniform(250, 700)
+            pts = [(r.uniform(-26, 26), r.uniform(-20, 20)) for _ in range(4)]
+            col = (220, 60, 60) if i % 4 == 0 else (238, 234, 226)
+            lst.append(dict(vx=math.cos(ang) * sp, vy=math.sin(ang) * sp, rot=r.uniform(-12, 12), pts=pts, col=col))
+        drops_coffee = [dict(vx=r.uniform(-300, 300), vy=-r.uniform(200, 650), rad=r.uniform(4, 9)) for _ in range(14)]
+        shards.append((lst, drops_coffee))
+
+    enc = Encoder(OUT)
+    nf = int(round(TOTAL * FPS))
+    for f in range(nf):
+        t = f / FPS
+        k = max(i for i, dr in enumerate(drops) if dr["appear"] <= t + 1e-9)
+        dr = drops[k]
+        ms = (t - dr["impact"]) * 1000
+        if abs(ms) < 0.5:
+            ms = 0.0
+        s, c = surf()
+        land_x = TABLE_X1 + dr["vx"] * (dr["impact"] - dr["leave"])
+        # landing marker
+        c.set_line_width(3); rgb(c, (255, 200, 120), 0.35); c.set_dash([10, 8])
+        c.move_to(land_x - 90, FLOOR_Y + 8); c.line_to(land_x + 90, FLOOR_Y + 8); c.stroke(); c.set_dash([])
+        # cat
+        paw = 0.0
+        if dr["swipe"] <= t < dr["leave"] + 0.1:
+            p = (t - dr["swipe"]) / 0.14
+            paw = ease(min(1, p)) if p < 1 else max(0, 1 - (t - dr["leave"]) / 0.1)
+        if t > dr["impact"] + 1e-6:
+            mood = "happy"
+        elif t >= dr["leave"]:
+            mood = "watch"
+        else:
+            mood = "normal"
+        mug_start = TABLE_X1 - MUG_W / 2 - 8
+        # mug
+        if t < dr["impact"]:
+            if t < dr["swipe"] + 0.06:
+                pop = ease_out_back((t - dr["appear"]) / 0.18)
+                if pop > 0.01:
+                    ell(c, mug_start, TABLE_Y + 2, 40 * pop, 6 * pop); rgb(c, (0, 0, 0), 0.35); c.fill()
+                    draw_mug(c, mug_start, TABLE_Y, 0, 1, max(0.01, pop))
+            elif t < dr["leave"]:
+                p = (t - dr["swipe"] - 0.06) / (dr["leave"] - dr["swipe"] - 0.06)
+                x = mug_start + (TABLE_X1 + MUG_W * 0.2 - mug_start) * ease(p)
+                draw_mug(c, x, TABLE_Y, 0.15 * p)
+            else:
+                tf = t - dr["leave"]
+                x = TABLE_X1 + MUG_W * 0.2 + dr["vx"] * tf
+                y = TABLE_Y + 0.5 * G * tf * tf
+                # shadow growing on floor
+                p = min(1, (y - TABLE_Y) / (FLOOR_Y - TABLE_Y))
+                ell(c, x, FLOOR_Y + 6, 20 + 30 * p, 5 + 4 * p); rgb(c, (0, 0, 0), 0.2 + 0.3 * p); c.fill()
+                # motion streaks
+                c.set_line_width(3); rgb(c, (255, 255, 255), 0.25)
+                for dx in (-20, 0, 20):
+                    c.move_to(x + dx, y - MUG_H - 10); c.line_to(x + dx, y - MUG_H - 10 - 60 * p); c.stroke()
+                draw_mug(c, x, y, 0.15 + dr["spin"] * 0.15 * tf)
+        else:
+            k2 = t - dr["impact"]
+            ix = TABLE_X1 + MUG_W * 0.2 + dr["vx"] * (dr["impact"] - dr["leave"])
+            if k2 < 1e-6:
+                draw_mug(c, ix, FLOOR_Y, 0.15 + dr["spin"] * 0.15 * (dr["impact"] - dr["leave"]))
+            else:
+                lst, coffee = shards[k]
+                # puddle
+                pr = min(1, k2 / 0.25)
+                ell(c, ix, FLOOR_Y + 10, 30 + 80 * pr, 6 + 12 * pr); rgb(c, (90, 50, 26), 0.9); c.fill()
+                for sd in lst:
+                    x = ix + sd["vx"] * k2
+                    y = FLOOR_Y - 20 + sd["vy"] * k2 + 0.5 * G * k2 * k2
+                    if y > FLOOR_Y + 4:
+                        y = FLOOR_Y + 4
+                    c.save(); c.translate(x, y); c.rotate(sd["rot"] * k2)
+                    c.move_to(*sd["pts"][0])
+                    for p_ in sd["pts"][1:]:
+                        c.line_to(*p_)
+                    c.close_path(); rgb(c, sd["col"]); c.fill(); c.restore()
+                for cd in coffee:
+                    x = ix + cd["vx"] * k2
+                    y = FLOOR_Y - 10 + cd["vy"] * k2 + 0.5 * G * k2 * k2
+                    if y < FLOOR_Y + 6:
+                        c.new_sub_path(); c.arc(x, y, cd["rad"], 0, 2 * math.pi); rgb(c, (110, 64, 36)); c.fill()
+                # impact flash ring
+                if k2 < 0.18:
+                    c.set_line_width(5); rgb(c, (255, 230, 180), 1 - k2 / 0.18)
+                    ell(c, ix, FLOOR_Y, 40 + 500 * k2, 8 + 90 * k2); c.stroke()
+        draw_cat(c, CAT_X, TABLE_Y, mood, paw)
+        img = room.copy()
+        img.alpha_composite(s2pil(s))
+        img.alpha_composite(meter_layer(k, ms))
+        enc.write(img)
+
+    # ---------------- audio ----------------
+    mix = Mix(TOTAL, seed=17)
+    r = mix.rng
+    beat = 60 / 92
+    t = 0.0
+    i = 0
+    chords = [(45, 52, 57, 60), (41, 48, 53, 57), (43, 50, 55, 59), (40, 47, 52, 55)]
+    while t < TOTAL - 0.2:
+        if i % 4 == 0:
+            mix.add(pad_note([midi(x) for x in chords[(i // 4) % 4]], min(beat * 4, TOTAL - t), 0.10, 1000), t)
+        mix.add(sfx_kick(0.3) if i % 2 == 0 else sfx_snare(r, 0.1), t)
+        mix.add(sfx_hat(r, 0.05), t + beat / 2)
+        t += beat
+        i += 1
+
+    def shatter():
+        n = int(0.7 * SR)
+        tq = np.arange(n) / SR
+        y = hp(r.standard_normal(n), 2500) * np.exp(-tq / 0.05) * 0.9
+        y += lp(r.standard_normal(n), 400) * np.exp(-tq / 0.04) * 0.8
+        y += sfx_kick(0.6)[:n] if len(sfx_kick()) >= n else np.pad(sfx_kick(0.6), (0, n - len(sfx_kick())))
+        for _ in range(26):
+            st = int(r.uniform(0, 0.4) * SR)
+            fq = r.uniform(2500, 7000)
+            ln = int(0.08 * SR)
+            if st + ln < n:
+                tt_ = np.arange(ln) / SR
+                y[st:st + ln] += np.sin(2 * np.pi * fq * tt_) * np.exp(-tt_ / 0.012) * r.uniform(0.15, 0.4)
+        return y / np.abs(y).max()
+
+    def meow():
+        dur = 0.38
+        tq = tt(dur)
+        f0 = 480 + 330 * np.sin(np.pi * tq / dur) ** 0.7 - 80 * tq / dur
+        ph = np.cumsum(f0) / SR
+        saw = 2 * (ph % 1) - 1
+        y = bp(saw, 600, 900) * 1.0 + bp(saw, 1100, 1600) * 0.8 + bp(saw, 2400, 3200) * 0.4
+        e = np.sin(np.pi * tq / dur) ** 0.6
+        return y / np.abs(y).max() * e
+
+    for dr in drops:
+        mix.add(sfx_pop(r, 600, 0.25), dr["appear"])
+        mix.add(sfx_whoosh(r, 0.2, 600, 5000, 0.35), dr["swipe"])
+        mix.add(sfx_whoosh(r, dr["impact"] - dr["leave"], 300, 2500, 0.2), dr["leave"])
+        mix.add(shatter() * 0.75, dr["impact"], pan=r.uniform(-0.2, 0.3))
+        if dr["meow"]:
+            mix.add(meow() * 0.3, dr["swipe"] - 0.3, pan=-0.3)
+    mix.save(WAV)
+    enc.finish(WAV)
+    os.remove(WAV)
+    return [(round(dr["impact"], 3)) for dr in drops], TOTAL
+
+
+if __name__ == "__main__":
+    print(main())

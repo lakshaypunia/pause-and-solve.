@@ -1,0 +1,5 @@
+{"out": "/home/claude/gen/out/Puzzle 1 - bird.mp4", "answer": "E10", "min_moves": 2, "events": 186}
+{"out": "/home/claude/gen/out/Puzzle 2 - fish.mp4", "answer": "J11", "min_moves": 2, "events": 154}
+{"out": "/home/claude/gen/out/Puzzle 3 - butterfly.mp4", "answer": "C8", "min_moves": 2, "events": 136}
+{"out": "/home/claude/gen/out/Puzzle 4 - bee.mp4", "answer": "H10", "min_moves": 2, "events": 206}
+{"out": "/home/claude/gen/out/Puzzle 5 - ladybug.mp4", "answer": "B8", "min_moves": 2, "events": 127}
