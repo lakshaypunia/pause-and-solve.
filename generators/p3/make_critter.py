@@ -87,6 +87,11 @@ V = {
                        voice="critters.snd_squeak()", impact="critters.snd_splat(r)",
                        puddle=(255, 178, 206), center=(232, 176, 112), drop=(255, 130, 180), rad=(3, 7),
                        shard=("(255, 128, 184)", "(220, 160, 96)")),
+    "plushladdoo": dict(out="Pause 27 - plush cat laddoo HARD MODE", title="Pause before the laddoo DROPS!", dir="out18", plush=True,
+                        char="draw_cat_plush", obj="make_laddoo(MUG_W, MUG_H)", wh=(104, 100), seed=6101,
+                        voice="meow()", impact="critters.snd_splat(r)",
+                        puddle=(236, 150, 34), center=(255, 196, 80), drop=(250, 170, 50), rad=(3, 6),
+                        shard=("(250, 170, 48)", "(214, 120, 20)")),
 }
 
 name = sys.argv[1]

@@ -2512,5 +2512,110 @@
    "youtube": "unknown"
   },
   "known_metrics": null
+ },
+ {
+  "id": "odd-emoji-8-kiss-face",
+  "n": 72,
+  "name": "Odd Emoji 8 - kiss face",
+  "series": "Odd emoji",
+  "format": "odd-emoji",
+  "generator": "p2/p_emoji8.py",
+  "file": "videos/odd-emoji-8-kiss-face.mp4",
+  "youtube": {
+   "title": "Only 1% can find the odd emoji in 10 seconds 😗 #shorts",
+   "description": "One emoji in this grid is different. Can you find it before the timer runs out? 👀\nComment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #findtheoddoneout #emojichallenge #puzzle #brainteaser",
+   "tags": [
+    "find the odd emoji",
+    "odd one out",
+    "emoji challenge",
+    "emoji puzzle",
+    "eye test",
+    "brain teaser",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the cell 👇 I'll pin the first correct answer 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "One emoji in this grid is different. Can you find it before the timer runs out? 👀\nComment the cell (like A1) 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #findtheoddoneout #emojichallenge #puzzle #brainteaser"
+  },
+  "answer": "G6",
+  "notes": "PROVEN slot: exact 15K format, eye-shape change (3.4% diff, like the 15K pair)",
+  "status": {
+   "instagram": "ready",
+   "youtube": "ready"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-27-plush-cat-laddoo-hard-mode",
+  "n": 73,
+  "name": "Pause 27 - plush cat laddoo HARD MODE",
+  "series": "Pause challenge",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py plushladdoo",
+  "file": "videos/pause-27-plush-cat-laddoo-hard-mode.mp4",
+  "youtube": {
+   "title": "Not the laddoo 😭 Pause before it DROPS! #shorts",
+   "description": "This cat has no respect for mithai 😼 Pause at exactly 0 ms before the laddoo hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #catlovers #laddoo",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "plush cat",
+    "laddoo",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "This cat has no respect for mithai 😼 Pause at exactly 0 ms before the laddoo hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #catlovers #laddoo"
+  },
+  "answer": null,
+  "notes": "VARIANT slot: Indian object (laddoo) vs Pause 19 plush cat egg",
+  "status": {
+   "instagram": "ready",
+   "youtube": "ready"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "hook-10-matchstick-9-6-7",
+  "n": 74,
+  "name": "Hook 10 - matchstick 9-6=7",
+  "series": "Matchstick",
+  "format": "matchstick",
+  "generator": "p3/p_hook_match3.py (+ match_solver.py)",
+  "file": "videos/hook-10-matchstick-9-6-7.mp4",
+  "youtube": {
+   "title": "Move ONE matchstick to fix 9-6=7 🔥 Only 2% can #shorts",
+   "description": "9-6=7 is wrong. Move just ONE matchstick to make it true 🔥 You have 15 seconds before the match burns out ⏱️\nComment the new equation 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#shorts #matchstickpuzzle #puzzle #iqtest #brainteaser",
+   "tags": [
+    "matchstick puzzle",
+    "move one matchstick",
+    "math puzzle",
+    "iq test",
+    "brain teaser",
+    "pause and solve"
+   ],
+   "pinned_comment": "Comment the new equation 👇 I'll pin the first correct one 📌",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "9-6=7 is wrong. Move just ONE matchstick to make it true 🔥 You have 15 seconds before the match burns out ⏱️\nComment the new equation 👇\n\nFollow for daily puzzles and brain teasers 🧠\n\n#pauseandsolve #matchstickpuzzle #puzzle #iqtest #brainteaser"
+  },
+  "answer": "9-8=1",
+  "notes": "NEW slot: matchstick series test. Unique solution (verified by match_solver); stick moves from the 7 to the 6",
+  "status": {
+   "instagram": "ready",
+   "youtube": "ready"
+  },
+  "known_metrics": null
  }
 ]

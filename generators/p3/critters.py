@@ -638,3 +638,33 @@ def make_mango(W_, H_):
 
 def draw_cat_plush(c, x, y, mood, paw, t=0.0):
     draw_cat2(c, x, y, mood, paw, t, outl=(232, 140, 64))
+
+
+def make_laddoo(W_, H_):
+    def draw(c, x, y, rot, alpha=1.0, sc=1.0):
+        c.save(); c.translate(x, y); c.rotate(rot); c.scale(sc, sc)
+        w, h = W_, H_
+        cy, R_ = -h * 0.5, w / 2
+        ell(c, 0, cy, R_, h / 2)
+        g = cairo.RadialGradient(-w * 0.18, cy - h * 0.2, 3, 0, cy, R_ * 1.1)
+        g.add_color_stop_rgba(0, 1.0, 0.78, 0.30, alpha); g.add_color_stop_rgba(1, 0.86, 0.46, 0.06, alpha)
+        c.set_source(g); c.fill_preserve()
+        c.save(); c.clip()
+        rr = np.random.default_rng(11)
+        for _ in range(230):          # boondi grains
+            a_, r_ = rr.uniform(0, 2 * math.pi), R_ * math.sqrt(rr.uniform(0, 1))
+            px, py = r_ * math.cos(a_), cy + r_ * math.sin(a_) * h / w
+            k = rr.uniform(0, 1)
+            c.new_sub_path(); c.arc(px, py, rr.uniform(3.0, 5.2), 0, 2 * math.pi)
+            c.set_source_rgba(1.0, 0.86, 0.45, 0.55 * alpha) if k < 0.5 else c.set_source_rgba(0.72, 0.36, 0.04, 0.45 * alpha)
+            c.fill()
+        c.restore(); c.new_path()
+        for k in range(5):            # a few pistachio bits on top
+            a_ = -math.pi / 2 + (k - 2) * 0.32
+            c.save(); c.translate(R_ * 0.55 * math.cos(a_), cy + R_ * 0.55 * math.sin(a_)); c.rotate(a_)
+            ell(c, 0, 0, 6, 3.2); c.set_source_rgba(0.45, 0.72, 0.30, alpha); c.fill(); c.restore()
+        hl = cairo.RadialGradient(-w * 0.2, cy - h * 0.22, 1, -w * 0.2, cy - h * 0.22, w * 0.26)
+        hl.add_color_stop_rgba(0, 1, 1, 1, 0.45 * alpha); hl.add_color_stop_rgba(1, 1, 1, 1, 0)
+        c.set_source(hl); c.new_sub_path(); c.arc(-w * 0.2, cy - h * 0.22, w * 0.26, 0, 2 * math.pi); c.fill()
+        c.restore()
+    return draw
