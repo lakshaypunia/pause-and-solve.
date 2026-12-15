@@ -703,3 +703,77 @@ def make_mug(W_, H_):
         _shine(c, -w * 0.25, -h * 0.75, w * 0.12, alpha, 0.35)
         c.restore()
     return draw
+
+
+def make_snowglobe(W_, H_):
+    def draw(c, x, y, rot, alpha=1.0, sc=1.0):
+        c.save(); c.translate(x, y); c.rotate(rot); c.scale(sc, sc)
+        w, h = W_, H_
+        bh = h * 0.22
+        R_ = w * 0.46
+        cy = -bh - R_ * 0.92
+        # glass sphere with water
+        c.new_sub_path(); c.arc(0, cy, R_, 0, 2 * math.pi)
+        g = cairo.RadialGradient(-R_ * 0.3, cy - R_ * 0.3, 2, 0, cy, R_)
+        g.add_color_stop_rgba(0, 0.86, 0.94, 1.0, 0.95 * alpha); g.add_color_stop_rgba(1, 0.52, 0.72, 0.92, 0.95 * alpha)
+        c.set_source(g); c.fill_preserve()
+        c.save(); c.clip()
+        # snowy ground + little tree + snowman
+        ell(c, 0, cy + R_ * 0.75, R_ * 1.1, R_ * 0.35); c.set_source_rgba(1, 1, 1, alpha); c.fill()
+        c.move_to(-R_ * 0.45, cy + R_ * 0.5); c.line_to(-R_ * 0.2, cy - R_ * 0.25); c.line_to(R_ * 0.05, cy + R_ * 0.5); c.close_path()
+        c.set_source_rgba(0.20, 0.55, 0.30, alpha); c.fill()
+        c.new_sub_path(); c.arc(-R_ * 0.2, cy - R_ * 0.28, 4, 0, 2 * math.pi); c.set_source_rgba(1, 0.85, 0.2, alpha); c.fill()
+        for yy, rr_ in ((cy + R_ * 0.42, R_ * 0.17), (cy + R_ * 0.17, R_ * 0.12)):
+            c.new_sub_path(); c.arc(R_ * 0.35, yy, rr_, 0, 2 * math.pi); c.set_source_rgba(1, 1, 1, alpha); c.fill()
+        c.new_sub_path(); c.arc(R_ * 0.35, cy + R_ * 0.17, 2, 0, 2 * math.pi); c.set_source_rgba(0.9, 0.45, 0.1, alpha); c.fill()
+        rs = np.random.default_rng(21)
+        for _ in range(40):
+            px, py = rs.uniform(-R_, R_), cy + rs.uniform(-R_, R_ * 0.6)
+            c.new_sub_path(); c.arc(px, py, rs.uniform(1.5, 3.2), 0, 2 * math.pi); c.set_source_rgba(1, 1, 1, 0.9 * alpha); c.fill()
+        c.restore(); c.new_path()
+        c.new_sub_path(); c.arc(0, cy, R_, 0, 2 * math.pi); c.set_line_width(3); c.set_source_rgba(1, 1, 1, 0.6 * alpha); c.stroke()
+        _shine(c, -R_ * 0.4, cy - R_ * 0.45, R_ * 0.35, alpha, 0.55)
+        # wooden base
+        c.move_to(-w * 0.42, -bh); c.line_to(w * 0.42, -bh); c.line_to(w * 0.5, 0); c.line_to(-w * 0.5, 0); c.close_path()
+        gb = cairo.LinearGradient(0, -bh, 0, 0)
+        gb.add_color_stop_rgba(0, 0.62, 0.38, 0.20, alpha); gb.add_color_stop_rgba(1, 0.40, 0.23, 0.12, alpha)
+        c.set_source(gb); c.fill()
+        c.rectangle(-w * 0.42, -bh * 0.62, w * 0.84, bh * 0.2); c.set_source_rgba(0.85, 0.20, 0.22, alpha); c.fill()
+        c.restore()
+    return draw
+
+
+def make_honeyjar(W_, H_):
+    def draw(c, x, y, rot, alpha=1.0, sc=1.0):
+        c.save(); c.translate(x, y); c.rotate(rot); c.scale(sc, sc)
+        w, h = W_, H_
+        lid_h = h * 0.14
+        r = w * 0.16
+        # jar body (rounded)
+        top = -h + lid_h
+        c.move_to(-w / 2 + r, top); c.line_to(w / 2 - r, top); c.curve_to(w / 2, top, w / 2, top, w / 2, top + r)
+        c.line_to(w / 2, -r); c.curve_to(w / 2, 0, w / 2, 0, w / 2 - r, 0); c.line_to(-w / 2 + r, 0)
+        c.curve_to(-w / 2, 0, -w / 2, 0, -w / 2, -r); c.line_to(-w / 2, top + r); c.curve_to(-w / 2, top, -w / 2, top, -w / 2 + r, top)
+        c.close_path()
+        g = cairo.LinearGradient(-w / 2, 0, w / 2, 0)
+        g.add_color_stop_rgba(0, 0.88, 0.52, 0.04, alpha); g.add_color_stop_rgba(0.4, 1.0, 0.74, 0.16, alpha)
+        g.add_color_stop_rgba(1, 0.80, 0.44, 0.02, alpha)
+        c.set_source(g); c.fill_preserve()
+        c.set_source_rgba(1, 0.9, 0.6, 0.5 * alpha); c.set_line_width(3); c.stroke()
+        # label
+        c.rectangle(-w * 0.4, -h * 0.58, w * 0.8, h * 0.28); c.set_source_rgba(0.99, 0.95, 0.84, alpha); c.fill()
+        c.select_font_face("Sans", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(w * 0.2)
+        te = c.text_extents("HONEY")
+        c.move_to(-te.width / 2 - te.x_bearing, -h * 0.44 - te.height / 2 - te.y_bearing)
+        c.set_source_rgba(0.62, 0.30, 0.04, alpha); c.show_text("HONEY")
+        # lid with cloth
+        c.rectangle(-w * 0.46, -h, w * 0.92, lid_h); c.set_source_rgba(0.86, 0.22, 0.20, alpha); c.fill()
+        c.set_source_rgba(1, 1, 1, 0.7 * alpha)
+        for i in range(6):
+            c.rectangle(-w * 0.46 + i * w * 0.92 / 6, -h, w * 0.92 / 12, lid_h); c.fill()
+        # honey drip from the lid
+        c.move_to(w * 0.18, -h + lid_h); c.curve_to(w * 0.16, -h + lid_h + 18, w * 0.26, -h + lid_h + 22, w * 0.24, -h + lid_h)
+        c.set_source_rgba(1.0, 0.70, 0.10, alpha); c.fill()
+        _shine(c, -w * 0.28, -h * 0.75, w * 0.12, alpha, 0.55)
+        c.restore()
+    return draw

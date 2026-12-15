@@ -2619,16 +2619,16 @@
   "known_metrics": null
  },
  {
-  "id": "pause-28-cat-coffee-mug-hard-mode",
+  "id": "pause-28-cat-snow-globe-hard-mode",
   "n": 75,
-  "name": "Pause 28 - cat coffee mug HARD MODE",
+  "name": "Pause 28 - cat snow globe HARD MODE",
   "series": "Cat pause",
   "format": "knock-off",
-  "generator": "p3/make_critter.py catmug",
-  "file": "videos/pause-28-cat-coffee-mug-hard-mode.mp4",
+  "generator": "p3/make_critter.py catglobe",
+  "file": "videos/pause-28-cat-snow-globe-hard-mode.mp4",
   "youtube": {
-   "title": "Pause before the mug SMASHES! ☕😼 HARD MODE #shorts",
-   "description": "Every cat owner knows this moment 😼☕ Pause at exactly 0 ms before the mug hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #catlovers",
+   "title": "Pause before the snow globe SHATTERS! ❄️😼 #shorts",
+   "description": "Not the snow globe 😭❄️ Pause at exactly 0 ms before it hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #catlovers",
    "tags": [
     "pause challenge",
     "reflex test",
@@ -2636,7 +2636,7 @@
     "reaction time",
     "pause the video",
     "cat",
-    "coffee mug",
+    "snow globe",
     "pause and solve"
    ],
    "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
@@ -2644,10 +2644,10 @@
    "category": "Entertainment"
   },
   "instagram": {
-   "caption": "Every cat owner knows this moment 😼☕ Pause at exactly 0 ms before the mug hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #catlovers"
+   "caption": "Not the snow globe 😭❄️ Pause at exactly 0 ms before it hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #catlovers"
   },
   "answer": null,
-  "notes": "PROVEN slot (cats): classic mug knock-off, cartoon cat with the new arm",
+  "notes": "Cat format, new object (owner asked for no more eggs)",
   "status": {
    "instagram": "ready",
    "youtube": "ready"
@@ -2655,16 +2655,16 @@
   "known_metrics": null
  },
  {
-  "id": "pause-29-cat-egg-impossible-mode",
+  "id": "pause-29-cat-honey-jar-impossible-mode",
   "n": 76,
-  "name": "Pause 29 - cat egg IMPOSSIBLE MODE",
+  "name": "Pause 29 - cat honey jar IMPOSSIBLE MODE",
   "series": "Cat pause",
   "format": "knock-off",
-  "generator": "p3/make_critter.py catimpossible",
-  "file": "videos/pause-29-cat-egg-impossible-mode.mp4",
+  "generator": "p3/make_critter.py cathoney",
+  "file": "videos/pause-29-cat-honey-jar-impossible-mode.mp4",
   "youtube": {
-   "title": "Pause before the egg CRACKS! 🥚 IMPOSSIBLE MODE #shorts",
-   "description": "3x speed 😼🥚 Almost nobody hits 0 ms on this one. Can you? Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #challenge",
+   "title": "Pause before the honey jar SMASHES! 🍯 IMPOSSIBLE MODE #shorts",
+   "description": "3x speed 😼🍯 Almost nobody hits 0 ms on this one. Can you? Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #challenge",
    "tags": [
     "pause challenge",
     "reflex test",
@@ -2672,7 +2672,7 @@
     "reaction time",
     "impossible challenge",
     "cat",
-    "egg",
+    "honey jar",
     "pause and solve"
    ],
    "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
@@ -2680,10 +2680,10 @@
    "category": "Entertainment"
   },
   "instagram": {
-   "caption": "3x speed 😼🥚 Almost nobody hits 0 ms on this one. Can you? Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #challenge"
+   "caption": "3x speed 😼🍯 Almost nobody hits 0 ms on this one. Can you? Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #challenge"
   },
   "answer": null,
-  "notes": "PROVEN slot (cats): Cat 3 egg at IMPOSSIBLE speed, new arm",
+  "notes": "Cat format, new object, IMPOSSIBLE speed",
   "status": {
    "instagram": "ready",
    "youtube": "ready"

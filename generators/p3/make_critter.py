@@ -101,6 +101,17 @@ V = {
                           sub="IMPOSSIBLE MODE · 3x speed", fast=True,
                           char="draw_cat2", obj="make_egg(MUG_W, MUG_H)", wh=(96, 122), seed=6303,
                           voice="meow()", impact="shatter()", shard=("(250, 246, 236)", "(236, 226, 206)"), **EGG),
+    "catglobe": dict(out="Pause 28 - cat snow globe HARD MODE", title="Pause before the snow globe SHATTERS!", dir="out18",
+                     char="draw_cat2", obj="make_snowglobe(MUG_W, MUG_H)", wh=(100, 124), seed=6404,
+                     voice="meow()", impact="shatter()",
+                     puddle=(200, 226, 246), center=(250, 252, 255), drop=(255, 255, 255), rad=(3, 6),
+                     shard=("(214, 234, 250)", "(150, 92, 50)")),
+    "cathoney": dict(out="Pause 29 - cat honey jar IMPOSSIBLE MODE", title="Pause before the honey jar SMASHES!", dir="out18",
+                     sub="IMPOSSIBLE MODE · 3x speed", fast=True,
+                     char="draw_cat2", obj="make_honeyjar(MUG_W, MUG_H)", wh=(96, 116), seed=6505,
+                     voice="meow()", impact="shatter()",
+                     puddle=(236, 160, 24), center=(255, 196, 56), drop=(250, 176, 36), rad=(4, 8),
+                     shard=("(250, 226, 170)", "(214, 50, 46)")),
 }
 
 name = sys.argv[1]

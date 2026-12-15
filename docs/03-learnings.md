@@ -47,3 +47,9 @@ A running log of what the numbers and the owner's feedback have taught us. Newes
 - Instagram shows reel counts with "T" for thousand when the phone is in Indian English (44T reels = 44,000).
 - Videos posted through the API can't use Instagram's trending music; they keep their own synthesized sound.
 - YouTube Shorts can keep growing for weeks; judge them later than Instagram.
+
+## Owner feedback, 15 Dec 2026
+- Cat reels are getting the most views right now: keep making cat ones.
+- **Don't reuse objects.** There are already lots of egg videos; every new cat reel needs an object we haven't used.
+  Used so far: mug, milk glass, plant pot, vase, cake, laptop, phone, egg (many), cupcake, watermelon, boba, donut,
+  tomato, pumpkin, coconut, mango, laddoo, snow globe, honey jar.
