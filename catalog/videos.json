@@ -2617,5 +2617,77 @@
    "youtube": "ready"
   },
   "known_metrics": null
+ },
+ {
+  "id": "pause-28-cat-coffee-mug-hard-mode",
+  "n": 75,
+  "name": "Pause 28 - cat coffee mug HARD MODE",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py catmug",
+  "file": "videos/pause-28-cat-coffee-mug-hard-mode.mp4",
+  "youtube": {
+   "title": "Pause before the mug SMASHES! ☕😼 HARD MODE #shorts",
+   "description": "Every cat owner knows this moment 😼☕ Pause at exactly 0 ms before the mug hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #catlovers",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "pause the video",
+    "cat",
+    "coffee mug",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "Every cat owner knows this moment 😼☕ Pause at exactly 0 ms before the mug hits the floor. Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #catlovers"
+  },
+  "answer": null,
+  "notes": "PROVEN slot (cats): classic mug knock-off, cartoon cat with the new arm",
+  "status": {
+   "instagram": "ready",
+   "youtube": "ready"
+  },
+  "known_metrics": null
+ },
+ {
+  "id": "pause-29-cat-egg-impossible-mode",
+  "n": 76,
+  "name": "Pause 29 - cat egg IMPOSSIBLE MODE",
+  "series": "Cat pause",
+  "format": "knock-off",
+  "generator": "p3/make_critter.py catimpossible",
+  "file": "videos/pause-29-cat-egg-impossible-mode.mp4",
+  "youtube": {
+   "title": "Pause before the egg CRACKS! 🥚 IMPOSSIBLE MODE #shorts",
+   "description": "3x speed 😼🥚 Almost nobody hits 0 ms on this one. Can you? Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#shorts #pausechallenge #reflextest #cat #challenge",
+   "tags": [
+    "pause challenge",
+    "reflex test",
+    "0 ms challenge",
+    "reaction time",
+    "impossible challenge",
+    "cat",
+    "egg",
+    "pause and solve"
+   ],
+   "pinned_comment": "What was your score? Comment it 👇 Hit 0 ms = legend 🏆",
+   "made_for_kids": false,
+   "category": "Entertainment"
+  },
+  "instagram": {
+   "caption": "3x speed 😼🥚 Almost nobody hits 0 ms on this one. Can you? Comment your score 👇\n\nFollow for daily pause challenges and puzzles 🧠\n\n#pauseandsolve #pausechallenge #reflextest #cat #challenge"
+  },
+  "answer": null,
+  "notes": "PROVEN slot (cats): Cat 3 egg at IMPOSSIBLE speed, new arm",
+  "status": {
+   "instagram": "ready",
+   "youtube": "ready"
+  },
+  "known_metrics": null
  }
 ]

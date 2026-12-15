@@ -668,3 +668,38 @@ def make_laddoo(W_, H_):
         c.set_source(hl); c.new_sub_path(); c.arc(-w * 0.2, cy - h * 0.22, w * 0.26, 0, 2 * math.pi); c.fill()
         c.restore()
     return draw
+
+
+def make_mug(W_, H_):
+    def draw(c, x, y, rot, alpha=1.0, sc=1.0):
+        c.save(); c.translate(x, y); c.rotate(rot); c.scale(sc, sc)
+        w, h = W_, H_
+        # handle (right side)
+        c.set_line_width(w * 0.13); c.set_source_rgba(0.95, 0.93, 0.90, alpha)
+        c.new_sub_path(); c.arc(w * 0.5, -h * 0.52, h * 0.24, -math.pi / 2, math.pi / 2); c.stroke()
+        # body
+        r = w * 0.12
+        c.move_to(-w / 2, -h); c.line_to(w / 2, -h); c.line_to(w / 2, -r)
+        c.curve_to(w / 2, 0, w / 2, 0, w / 2 - r, 0); c.line_to(-w / 2 + r, 0)
+        c.curve_to(-w / 2, 0, -w / 2, 0, -w / 2, -r); c.close_path()
+        g = cairo.LinearGradient(-w / 2, 0, w / 2, 0)
+        g.add_color_stop_rgba(0, 0.86, 0.84, 0.82, alpha); g.add_color_stop_rgba(0.35, 1, 1, 1, alpha)
+        g.add_color_stop_rgba(1, 0.82, 0.80, 0.78, alpha)
+        c.set_source(g); c.fill()
+        # red band + heart
+        c.rectangle(-w / 2, -h * 0.62, w, h * 0.12); c.set_source_rgba(0.90, 0.24, 0.28, alpha); c.fill()
+        hx, hy, s_ = 0, -h * 0.33, w * 0.0042
+        c.save(); c.translate(hx, hy); c.scale(w * 0.012, w * 0.012)
+        c.move_to(0, 6); c.curve_to(-12, -2, -6, -12, 0, -5); c.curve_to(6, -12, 12, -2, 0, 6)
+        c.set_source_rgba(0.90, 0.24, 0.28, alpha); c.fill(); c.restore()
+        # coffee surface at the rim
+        ell(c, 0, -h, w / 2, h * 0.07); c.set_source_rgba(0.98, 0.97, 0.95, alpha); c.fill()
+        ell(c, 0, -h + 2, w / 2 - 6, h * 0.05); c.set_source_rgba(0.42, 0.25, 0.13, alpha); c.fill()
+        # steam
+        c.set_line_width(4); c.set_line_cap(cairo.LINE_CAP_ROUND)
+        for dx in (-w * 0.18, w * 0.05, w * 0.25):
+            c.move_to(dx, -h - 8); c.curve_to(dx - 10, -h - 30, dx + 10, -h - 45, dx - 4, -h - 70)
+            c.set_source_rgba(1, 1, 1, 0.35 * alpha); c.stroke()
+        _shine(c, -w * 0.25, -h * 0.75, w * 0.12, alpha, 0.35)
+        c.restore()
+    return draw

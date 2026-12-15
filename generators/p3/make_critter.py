@@ -92,6 +92,15 @@ V = {
                         voice="meow()", impact="critters.snd_splat(r)",
                         puddle=(236, 150, 34), center=(255, 196, 80), drop=(250, 170, 50), rad=(3, 6),
                         shard=("(250, 170, 48)", "(214, 120, 20)")),
+    "catmug": dict(out="Pause 28 - cat coffee mug HARD MODE", title="Pause before the mug SMASHES!", dir="out18",
+                   char="draw_cat2", obj="make_mug(MUG_W, MUG_H)", wh=(92, 112), seed=6202,
+                   voice="meow()", impact="shatter()",
+                   puddle=(112, 66, 34), center=(150, 96, 56), drop=(120, 72, 40), rad=(4, 8),
+                   shard=("(250, 250, 248)", "(228, 64, 70)")),
+    "catimpossible": dict(out="Pause 29 - cat egg IMPOSSIBLE MODE", title="Pause before the egg CRACKS!", dir="out18",
+                          sub="IMPOSSIBLE MODE · 3x speed", fast=True,
+                          char="draw_cat2", obj="make_egg(MUG_W, MUG_H)", wh=(96, 122), seed=6303,
+                          voice="meow()", impact="shatter()", shard=("(250, 246, 236)", "(236, 226, 206)"), **EGG),
 }
 
 name = sys.argv[1]
