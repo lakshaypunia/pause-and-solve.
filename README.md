@@ -17,6 +17,7 @@ Any Claude chat or project can clone this repo and continue the work.
 | `docs/04-render-pipeline.md` | Setup, rendering, quality checks, finishing and cataloguing a video |
 | `docs/05-upload-strategy.md` | The posting strategy: proven vs. variant vs. new slots, thresholds, scaling |
 | `docs/06-automation-mcp.md` | Design of the Instagram + YouTube MCP server and the daily automation loop |
+| `docs/07-youtube-setup.md` | Checklist of the YouTube credentials to collect before building the server |
 | `catalog/videos.json` | One entry per finished video: file, format, generator, YouTube title/description/tags, pinned comment, Instagram caption, answer, status |
 | `catalog/videos.csv` | Same catalog as a spreadsheet |
 | `analytics/metrics.csv` | Metric snapshots per video and platform (manual now, API later) |
